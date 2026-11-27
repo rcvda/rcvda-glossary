@@ -9008,3 +9008,228 @@
   scope:
   - clr.da
   agreed: y
+- term: Registered Charity
+  id: registered-charity
+  abbr: ''
+  full_term: Registered Charity
+  aliases: Registered Charity|Registered Charities|registered charity
+  type: legal-term
+  definition: An organisation established for exclusively charitable purposes for the public benefit, entered on the register maintained by the Charity Commission for England & Wales under the Charities Act 2011 (registration is generally required above £5,000 income). It may take several legal forms — a Charitable Incorporated Organisation, a Charitable Company, a Charitable Trust or an Unincorporated Association.
+  source: Charities Act 2011
+  source_url: https://www.legislation.gov.uk/ukpga/2011/25/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: &id001
+    - Terms
+    - VCSE
+- term: Charitable Incorporated Organisation
+  id: charitable-incorporated-organisation
+  abbr: CIO
+  full_term: Charitable Incorporated Organisation
+  aliases: CIO|CIOs|Charitable Incorporated Organisation|Charitable Incorporated Organisations
+  type: legal-term
+  definition: 'An incorporated legal form available only to charities (Charities Act 2011, Part 11), registered with the Charity Commission alone — not Companies House — giving trustees limited liability without company registration. Two constitutions exist: a Foundation (the trustees are the only voting members) and an Association (a wider voting membership).'
+  source: Charities Act 2011, Part 11
+  source_url: https://www.legislation.gov.uk/ukpga/2011/25/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Charitable Company
+  id: charitable-company
+  abbr: ''
+  full_term: Charitable Company
+  aliases: Charitable Company|charitable company|charitable company limited by guarantee
+  type: legal-term
+  definition: A charity incorporated as a company limited by guarantee (Companies Act 2006) that is also registered with the Charity Commission, so it is registered at both Companies House and the Commission. The older incorporated form, now often superseded by the Charitable Incorporated Organisation.
+  source: Companies Act 2006; Charities Act 2011
+  source_url: https://www.legislation.gov.uk/ukpga/2006/46/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Community Interest Company
+  id: community-interest-company
+  abbr: CIC
+  full_term: Community Interest Company
+  aliases: CIC|CICs|Community Interest Company|Community Interest Companies
+  type: legal-term
+  definition: A limited company trading for community benefit rather than private profit, with a statutory asset lock, created by the Companies (Audit, Investigations and Community Enterprise) Act 2004 and regulated by the Office of the Regulator of Community Interest Companies. It is not a charity, and may be limited by guarantee or by shares.
+  source: Companies (Audit, Investigations and Community Enterprise) Act 2004
+  source_url: https://www.legislation.gov.uk/ukpga/2004/27/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Registered Society
+  id: registered-society
+  abbr: ''
+  full_term: Registered Society
+  aliases: Registered Society|Registered Societies|registered society|Industrial and Provident Society
+  type: legal-term
+  definition: A society registered with the Financial Conduct Authority (FCA) under the Co-operative and Community Benefit Societies Act 2014, as either a Co-operative Society or a Community Benefit Society. Credit Unions, Friendly Societies and Working Men's Clubs are Registered Society forms with their own governing statutes. Formerly "Industrial and Provident Societies".
+  source: Co-operative and Community Benefit Societies Act 2014
+  source_url: https://www.legislation.gov.uk/ukpga/2014/14/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Co-operative Society
+  id: co-operative-society
+  abbr: ''
+  full_term: Co-operative Society
+  aliases: Co-operative Society|Cooperative Society|co-operative society|co-op
+  type: legal-term
+  definition: A Registered Society run for the mutual benefit of its members, who use its services, under the Co-operative and Community Benefit Societies Act 2014. Any surplus is returned to members (for example as a dividend) rather than held for the wider community, and it carries no statutory asset lock by default.
+  source: Co-operative and Community Benefit Societies Act 2014
+  source_url: https://www.legislation.gov.uk/ukpga/2014/14/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Community Benefit Society
+  id: community-benefit-society
+  abbr: ''
+  full_term: Community Benefit Society
+  aliases: Community Benefit Society|bencom|community benefit society
+  type: legal-term
+  definition: A Registered Society carrying on business for the benefit of the wider community rather than its own members, under the Co-operative and Community Benefit Societies Act 2014. It may adopt a statutory asset lock, permanently dedicating its assets to community purposes. Also known as a "bencom".
+  source: Co-operative and Community Benefit Societies Act 2014
+  source_url: https://www.legislation.gov.uk/ukpga/2014/14/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Credit Union
+  id: credit-union
+  abbr: ''
+  full_term: Credit Union
+  aliases: Credit Union|Credit Unions|credit union
+  type: legal-term
+  definition: A member-owned financial Co-operative providing savings and affordable loans to members who share a defined common bond, registered under the Credit Unions Act 1979 and regulated by the Financial Conduct Authority (FCA) and the Prudential Regulation Authority (PRA).
+  source: Credit Unions Act 1979
+  source_url: https://www.legislation.gov.uk/ukpga/1979/34/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Friendly Society
+  id: friendly-society
+  abbr: ''
+  full_term: Friendly Society
+  aliases: Friendly Society|Friendly Societies|friendly society
+  type: legal-term
+  definition: A mutual association providing its members with financial protection such as insurance, savings or benefits during sickness, retirement or bereavement. Newer societies incorporate under the Friendly Societies Act 1992; older registered societies fall under the Friendly Societies Act 1974.
+  source: Friendly Societies Act 1992; Friendly Societies Act 1974
+  source_url: https://www.legislation.gov.uk/ukpga/1992/40/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Working Men's Club
+  id: working-mens-club
+  abbr: ''
+  full_term: Working Men's Club
+  aliases: Working Men's Club|Working Men's Clubs|working men's club
+  type: legal-term
+  definition: A members' social club, historically for working people, typically registered as a Registered Society under the Co-operative and Community Benefit Societies Act 2014; many are affiliated to the Working Men's Club and Institute Union.
+  source: Co-operative and Community Benefit Societies Act 2014
+  source_url: https://www.legislation.gov.uk/ukpga/2014/14/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Community Amateur Sports Club
+  id: community-amateur-sports-club
+  abbr: CASC
+  full_term: Community Amateur Sports Club
+  aliases: CASC|CASCs|Community Amateur Sports Club|Community Amateur Sports Clubs
+  type: legal-term
+  definition: An amateur sports club registered with His Majesty's Revenue & Customs (HMRC) under the Corporation Tax Act 2010 (Part 13, Chapter 9), giving it charity-like tax reliefs. It is a tax status, not a charity — the two are mutually exclusive.
+  source: Corporation Tax Act 2010, Part 13, Chapter 9
+  source_url: https://www.legislation.gov.uk/ukpga/2010/4/contents
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id001
+- term: Based-in
+  id: based-in
+  abbr: ''
+  full_term: Based-in
+  aliases: Based-in|based-in|based in
+  type: method
+  definition: 'Redcar & Cleveland Voluntary Development Agency''s headline way of counting the sector: an organisation is counted in the borough where its registered office or headquarters sits, as distinct from the wider "operating in" or area-of-benefit count (organisations based elsewhere that work in the borough), which is kept as a secondary reach measure.'
+  source: RCVDA, State of the Sector methodology
+  source_url: https://github.com/rcvda/tees-valley-vcse-sector
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: &id002
+    - Terms
+    - Statistics & data sources
+- term: UK Business Counts Turnover Bands
+  id: uk-business-counts-turnover-bands
+  abbr: ''
+  full_term: UK Business Counts Turnover Bands
+  aliases: UK Business Counts Turnover Bands|UK Business Counts|turnover bands|ONS turnover bands
+  type: method
+  definition: The turnover size bands (£0–£49k to £50m and over) in the Office for National Statistics (ONS) UK Business Counts dataset (Nomis table NM_199_1), used to set the charity income distribution against the wider local business base. Counts are of enterprises registered for Value Added Tax (VAT) and/or Pay As You Earn (PAYE), rounded to the nearest 5.
+  source: Office for National Statistics, UK Business Counts (Nomis NM_199_1)
+  source_url: https://www.nomisweb.co.uk/datasets/idbrent
+  org_ref: ''
+  org_ref_url: null
+  scope:
+  - rcvda
+  note: ''
+  agreed: y
+  groups:
+    rcvda: *id002
