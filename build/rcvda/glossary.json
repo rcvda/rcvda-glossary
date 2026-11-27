@@ -4227,6 +4227,101 @@
         "Terms",
         "Statistics & data sources"
       ]
+    },
+    {
+      "id": "active-organisation",
+      "term": "Active Organisation",
+      "abbr": null,
+      "full_term": "Active Organisation",
+      "aliases": [
+        "Active Organisation",
+        "active organisation",
+        "active"
+      ],
+      "type": "method",
+      "definition": "An organisation currently on its register — not removed, dissolved or struck off. The dashboard's headline figures describe the active sector.",
+      "source": "RCVDA, State of the Sector methodology",
+      "source_url": "https://github.com/rcvda/tees-valley-vcse-sector",
+      "org_ref": null,
+      "org_ref_url": null,
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "VCSE"
+      ]
+    },
+    {
+      "id": "gross-value-added",
+      "term": "Gross Value Added",
+      "abbr": "GVA",
+      "full_term": "Gross Value Added",
+      "aliases": [
+        "GVA",
+        "Gross Value Added",
+        "gross value added"
+      ],
+      "type": "method",
+      "definition": "A measure of the value an area's economy generates, published by the Office for National Statistics (balanced, current prices). The dashboard sets the active Registered Charities' total reported income against it as a scale comparison — income is turnover, not value added, so this shows relative scale, not the sector's share of the economy.",
+      "source": "Office for National Statistics",
+      "source_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva",
+      "org_ref": null,
+      "org_ref_url": null,
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "sector-turnover",
+      "term": "Sector Turnover",
+      "abbr": null,
+      "full_term": "Sector Turnover",
+      "aliases": [
+        "Sector Turnover",
+        "sector turnover"
+      ],
+      "type": "method",
+      "definition": "The total latest-year income of the active organisations that report one; many small groups report none, so it understates the sector's full activity.",
+      "source": "RCVDA, State of the Sector methodology",
+      "source_url": "https://github.com/rcvda/tees-valley-vcse-sector",
+      "org_ref": null,
+      "org_ref_url": null,
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
+    },
+    {
+      "id": "navca-model",
+      "term": "NAVCA Model",
+      "abbr": null,
+      "full_term": "NAVCA Model",
+      "aliases": [
+        "NAVCA Model",
+        "NAVCA model",
+        "NAVCA 26% model"
+      ],
+      "type": "method",
+      "definition": "A national estimate, from the National Association for Voluntary and Community Action (NAVCA), that Registered Charities make up about 26% of the whole Voluntary, Community, Faith and Social Enterprise (VCFSE) sector — used to project the unregistered community groups that no register captures.",
+      "source": "National Association for Voluntary and Community Action (NAVCA)",
+      "source_url": "https://navca.org.uk/",
+      "org_ref": null,
+      "org_ref_url": null,
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
     }
   ]
 }
