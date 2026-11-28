@@ -1,6 +1,6 @@
 - term: ACT Middlesbrough
   id: act-middlesbrough
-  autolink: false
+  autolink_exclude: ACT
   abbr: ACT
   full_term: Accessing Change Together
   aliases: ACT Middlesbrough|ACT|Accessing Change Together
@@ -135,7 +135,7 @@
   agreed: y
 - term: ASK ME Ambassadors
   id: ask-me-ambassadors
-  autolink: false
+  autolink_exclude: ASK
   abbr: ''
   full_term: ASK ME Ambassadors
   aliases: ASK
@@ -171,7 +171,7 @@
     clr: A named partner on the South Tees Changing Futures Programme Board.
 - term: BOLD
   id: bold
-  autolink: false
+  autolink_exclude: BOLD
   abbr: BOLD
   full_term: Better Outcomes through Linked Data
   aliases: BOLD
@@ -522,7 +522,7 @@
   agreed: y
 - term: DARE
   id: dare
-  autolink: false
+  autolink_exclude: DARE
   abbr: DARE
   full_term: Domestic Abuse Routine Enquiry
   aliases: DARE|Domestic Abuse Routine Enquiry
@@ -541,7 +541,7 @@
   agreed: y
 - term: DASH
   id: dash
-  autolink: false
+  autolink_exclude: DASH
   abbr: DASH
   full_term: Domestic Abuse, Stalking and Honour-Based Violence
   aliases: DASH
@@ -663,7 +663,7 @@
     - Local Authorities
 - term: Duty Worker
   id: duty-worker
-  autolink: false
+  autolink_exclude: DUTY
   abbr: ''
   full_term: Duty Worker
   aliases: DUTY
@@ -1068,7 +1068,7 @@
   agreed: y
 - term: HI
   id: hi
-  autolink: false
+  autolink_exclude: HI
   abbr: HI
   full_term: Health Inequalities
   aliases: HI|Health Inequalities
@@ -1838,7 +1838,7 @@
     - NHS & Public Health
 - term: NICE
   id: nice
-  autolink: false
+  autolink_exclude: NICE
   abbr: NICE
   full_term: National Institute for Health and Care Excellence
   aliases: NICE
@@ -1948,7 +1948,7 @@
     clr.hf: A member of the Tees Valley Lettings Partnership.
 - term: Not ready to engage
   id: not-ready-to-engage
-  autolink: false
+  autolink_exclude: NOT
   abbr: ''
   full_term: Not ready to engage
   aliases: NOT
@@ -1965,7 +1965,7 @@
   agreed: y
 - term: No Wrong Door
   id: no-wrong-door
-  autolink: false
+  autolink_exclude: "NO"
   abbr: ''
   full_term: No Wrong Door
   aliases: 'NO'
@@ -3482,7 +3482,7 @@
     - VCSE
 - term: Community Asset Transfer
   id: community-asset-transfer
-  autolink: false
+  autolink_exclude: CAT
   abbr: CAT
   full_term: Community Asset Transfer
   aliases: CAT|Community Asset Transfer
@@ -6121,7 +6121,7 @@
 # [High · cited 1×]  # proposed scope: rcvda -> [Statistics & data sources] (new) or jsna lens
 - term: MUST
   id: must-tool
-  autolink: false
+  autolink_exclude: MUST
   abbr: MUST
   full_term: Malnutrition Universal Screening Tool
   aliases: MUST|Malnutrition Universal Screening Tool|MUST Service
@@ -6831,7 +6831,7 @@
 # [Medium · cited 2×]  # proposed scope: rcvda -> [Organisations, Nationally]  (international body)
 - term: WHO
   id: who
-  autolink: false
+  autolink_exclude: WHO
   abbr: WHO
   full_term: World Health Organization
   aliases: WHO|World Health Organization|World Health Organisation

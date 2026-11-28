@@ -179,6 +179,7 @@ def entry_json(e):
         "source": e.get("source") or None, "source_url": e.get("source_url"),
         "org_ref": e.get("org_ref") or None, "org_ref_url": e.get("org_ref_url"),
         "autolink": False if (e.get("autolink") is False or str(e.get("autolink")).strip().lower() in ("false", "no", "0", "off")) else True,
+        "autolink_exclude": [a.strip() for a in str(e.get("autolink_exclude") or "").split("|") if a.strip()],
     }
 
 def master_json(entries):

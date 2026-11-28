@@ -15,7 +15,10 @@
     "source_url": "https://www.middlesbrough.gov.uk/adult-social-care/accessing-change-together/",
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "ACT"
+    ],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -39,6 +42,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -63,6 +67,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md",
@@ -86,6 +91,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -109,6 +115,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -131,6 +138,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw",
@@ -157,6 +165,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -182,7 +191,10 @@
     "source_url": "https://womensaid.org.uk/what-we-do/change-that-lasts/askme/",
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "ASK"
+    ],
     "plain": null,
     "scope": [
       "clr.da"
@@ -205,6 +217,7 @@
     "org_ref": "findthatcharity org ID GB-SHPE-LH4401",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-SHPE-LH4401",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -228,7 +241,10 @@
     "source_url": "https://www.gov.uk/government/publications/ministry-of-justice-better-outcomes-through-linked-data-bold/ministry-of-justice-better-outcomes-through-linked-data-bold",
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "BOLD"
+    ],
     "plain": null,
     "scope": [
       "clr.md"
@@ -251,6 +267,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -273,6 +290,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -295,6 +313,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -318,6 +337,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -341,6 +361,7 @@
     "org_ref": "Companies House GB-COH-02893590",
     "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/02893590",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -364,6 +385,7 @@
     "org_ref": "findthatcharity org ID GB-COH-03345012",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-COH-03345012",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -388,6 +410,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -411,6 +434,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -436,6 +460,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -460,6 +485,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -484,6 +510,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md",
@@ -509,6 +536,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -532,6 +560,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-PB251",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB251",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw",
@@ -555,6 +584,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -580,6 +610,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -603,6 +634,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -628,6 +660,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -650,6 +683,7 @@
     "org_ref": "findthatcharity org ID GB-GOVUK-college-of-policing (College of Policing)",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOVUK-college-of-policing",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -672,7 +706,10 @@
     "source_url": "https://www.cleveland.pcc.police.uk/working-for-you/decisions/decision-notices/decision-2025-26-018-domestic-abuse-routine-enquiry/",
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "DARE"
+    ],
     "plain": null,
     "scope": [
       "clr.da"
@@ -694,7 +731,10 @@
     "source_url": "https://www.college.police.uk/article/police-better-equipped-spot-controlling-behaviour",
     "org_ref": "findthatcharity org ID GB-GOVUK-college-of-policing (College of Policing)",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOVUK-college-of-policing",
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "DASH"
+    ],
     "plain": null,
     "scope": [
       "clr.da"
@@ -717,6 +757,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -741,6 +782,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D12",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D12",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip",
@@ -764,6 +806,7 @@
     "org_ref": "findthatcharity org ID GB-GOVUK-department-for-levelling-up-housing-and-communities",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOVUK-department-for-levelling-up-housing-and-communities",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md",
@@ -789,6 +832,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -812,6 +856,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip",
@@ -834,7 +879,10 @@
     "source_url": null,
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "DUTY"
+    ],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -858,6 +906,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D10",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D10",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md",
@@ -881,6 +930,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -904,6 +954,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -930,6 +981,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -952,6 +1004,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -974,6 +1027,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1151939 (Centre for Justice Innovation)",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1151939",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -996,6 +1050,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1019,6 +1074,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1042,6 +1098,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -1067,6 +1124,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -1091,6 +1149,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -1113,6 +1172,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1136,6 +1196,7 @@
     "org_ref": "findthatcharity org ID GB-LAE-GMCA (Greater Manchester Combined Authority)",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-GMCA",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1163,6 +1224,7 @@
     "org_ref": "findthatcharity org ID GB-LAE-GMCA (Greater Manchester Combined Authority)",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-GMCA",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1185,6 +1247,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1086897",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1086897",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -1210,6 +1273,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -1233,6 +1297,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -1255,6 +1320,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -1277,6 +1343,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -1306,6 +1373,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw",
@@ -1332,6 +1400,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -1354,7 +1423,10 @@
     "source_url": null,
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "HI"
+    ],
     "plain": null,
     "scope": [
       "clr.kw",
@@ -1379,6 +1451,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1403,6 +1476,7 @@
     "org_ref": "findthatcharity org ID XI-ROR-03e5xvd80",
     "org_ref_url": "https://findthatcharity.uk/orgid/XI-ROR-03e5xvd80",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -1425,6 +1499,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1089173",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1089173",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -1448,6 +1523,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -1472,6 +1548,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw",
@@ -1495,6 +1572,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -1517,6 +1595,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -1544,6 +1623,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -1568,6 +1648,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1590,6 +1671,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -1614,6 +1696,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1636,6 +1719,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md",
@@ -1660,6 +1744,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -1682,6 +1767,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -1704,6 +1790,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1214477",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1214477",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -1729,6 +1816,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -1751,6 +1839,7 @@
     "org_ref": "findthatcharity org ID XI-ROR-02vqh3346",
     "org_ref_url": "https://findthatcharity.uk/orgid/XI-ROR-02vqh3346",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1773,6 +1862,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -1796,6 +1886,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1819,6 +1910,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A target used to measure how well something is going.",
     "scope": [
       "clr.tip",
@@ -1844,6 +1936,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -1867,6 +1960,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -1889,6 +1983,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -1911,6 +2006,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -1937,6 +2033,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -1960,6 +2057,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -1983,6 +2081,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -2005,6 +2104,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -2027,6 +2127,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1106864 (SafeLives)",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1106864",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -2052,6 +2153,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -2074,6 +2176,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1209508",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1209508",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -2098,6 +2201,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D4",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D4",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -2125,6 +2229,7 @@
     "org_ref": "findthatcharity org ID GB-LAE-MDB",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-MDB",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The local council for the Middlesbrough area.",
     "scope": [
       "rcvda",
@@ -2152,6 +2257,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -2179,6 +2285,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -2202,6 +2309,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1137319",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1137319",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -2225,6 +2333,7 @@
     "org_ref": "findthatcharity org ID GB-NHS-01H",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-NHS-01H",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw",
@@ -2248,6 +2357,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -2270,6 +2380,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip",
@@ -2292,7 +2403,10 @@
     "source_url": "https://www.legislation.gov.uk/ukpga/2012/7/section/232",
     "org_ref": "findthatcharity org ID GB-GOR-PB474",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB474",
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "NICE"
+    ],
     "plain": null,
     "scope": [
       "clr.da",
@@ -2320,6 +2434,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -2342,6 +2457,7 @@
     "org_ref": "findthatcharity org ID XI-ROR-0187kwz08",
     "org_ref_url": "https://findthatcharity.uk/orgid/XI-ROR-0187kwz08",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md",
@@ -2365,6 +2481,7 @@
     "org_ref": "findthatcharity org ID GB-COH-05383959 (ANLP)",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-COH-05383959",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -2387,6 +2504,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1091434",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1091434",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -2410,6 +2528,7 @@
     "org_ref": "findthatcharity org ID GB-MPR-21256R",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-MPR-21256R",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -2433,7 +2552,10 @@
     "source_url": null,
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "NOT"
+    ],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -2455,7 +2577,10 @@
     "source_url": null,
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "NO"
+    ],
     "plain": null,
     "scope": [
       "clr.md"
@@ -2478,6 +2603,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -2501,6 +2627,7 @@
     "org_ref": "findthatcharity org ID GB-GOVUK-office-for-health-improvement-and-disparities",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOVUK-office-for-health-improvement-and-disparities",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md",
@@ -2524,6 +2651,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -2549,6 +2677,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -2571,6 +2700,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -2594,6 +2724,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -2617,6 +2748,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -2639,6 +2771,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -2661,6 +2794,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -2684,6 +2818,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -2708,6 +2843,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -2730,6 +2866,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1135959",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1135959",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The local charity that supports voluntary and community groups across Redcar & Cleveland.",
     "scope": [
       "clr.kw",
@@ -2764,6 +2901,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -2786,6 +2924,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -2810,6 +2949,7 @@
     "org_ref": "findthatcharity org ID GB-LAE-RCC",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-RCC",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The local council for the Redcar and Cleveland area.",
     "scope": [
       "rcvda",
@@ -2841,6 +2981,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -2863,6 +3004,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -2886,6 +3028,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -2908,6 +3051,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -2931,6 +3075,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -2953,6 +3098,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -2978,6 +3124,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3000,6 +3147,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -3022,6 +3170,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -3045,6 +3194,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -3067,6 +3217,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -3090,6 +3241,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -3112,6 +3264,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3134,6 +3287,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -3159,6 +3313,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -3184,6 +3339,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -3208,6 +3364,7 @@
     "org_ref": "findthatcharity org ID GB-NHS-RTR",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-NHS-RTR",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -3231,6 +3388,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -3255,6 +3413,7 @@
     "org_ref": "findthatcharity org ID GB-LAE-STT",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-STT",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The local council for the Stockton-on-Tees area.",
     "scope": [
       "rcvda",
@@ -3280,6 +3439,7 @@
     "org_ref": "findthatcharity org ID GB-GOVUK-social-work-england",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOVUK-social-work-england",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3302,6 +3462,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md"
@@ -3324,6 +3485,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The area made up of five council areas: Middlesbrough, Redcar & Cleveland, Stockton-on-Tees, Hartlepool and Darlington.",
     "scope": [
       "clr.hf",
@@ -3350,6 +3512,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -3372,6 +3535,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf"
@@ -3394,6 +3558,7 @@
     "org_ref": "findthatcharity org ID GB-NHS-RX3",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-NHS-RX3",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw",
@@ -3417,6 +3582,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -3442,6 +3608,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -3466,6 +3633,7 @@
     "org_ref": "findthatcharity org ID GB-COH-15441846",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-COH-15441846",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3490,6 +3658,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3512,6 +3681,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3534,6 +3704,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [],
     "context_notes": {},
@@ -3555,6 +3726,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3578,6 +3750,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -3604,6 +3777,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -3628,6 +3802,7 @@
     "org_ref": "findthatcharity org ID GB-LAE-TVCA",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-TVCA",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The body led by the Tees Valley Mayor that works across all five Tees Valley council areas on things like transport, jobs and skills.",
     "scope": [
       "clr.hf",
@@ -3655,6 +3830,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.hf",
@@ -3682,6 +3858,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Charities, community groups, faith groups and social enterprises: groups that exist to help people, not to make money for owners.",
     "scope": [
       "clr.da",
@@ -3717,6 +3894,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3739,6 +3917,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -3761,6 +3940,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3783,6 +3963,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.kw"
@@ -3806,6 +3987,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1001957",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1001957",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -3829,6 +4011,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.tip"
@@ -3854,6 +4037,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da",
@@ -3884,6 +4068,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1106864",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1106864",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -3907,6 +4092,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D18",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D18",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.md",
@@ -3932,6 +4118,7 @@
     "org_ref": "findthatcharity org ID GB-LAE-DAL",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-DAL",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The local council for the Darlington area.",
     "scope": [
       "rcvda",
@@ -3955,6 +4142,7 @@
     "org_ref": "findthatcharity org ID GB-LAE-HPL",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-LAE-HPL",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The local council for the Hartlepool area.",
     "scope": [
       "rcvda",
@@ -3980,6 +4168,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-326550",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-326550",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A charity that makes it easier for people to walk, wheel and cycle. It looks after the National Cycle Network.",
     "scope": [
       "rcvda",
@@ -4004,6 +4193,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1080282",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1080282",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A charity that supports villages, rural communities and community groups across the Tees Valley.",
     "scope": [
       "rcvda",
@@ -4030,6 +4220,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1084083",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1084083",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4053,6 +4244,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1001635",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1001635",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4076,6 +4268,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4099,6 +4292,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-PB481",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB481",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4122,6 +4316,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4145,6 +4340,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D101",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D101",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4168,6 +4364,7 @@
     "org_ref": "Companies House GB-COH-07459469",
     "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/07459469",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4193,6 +4390,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D6",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D6",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4216,6 +4414,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4239,6 +4438,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4262,6 +4462,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4285,6 +4486,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4307,7 +4509,10 @@
     "source_url": "https://www.legislation.gov.uk/ukpga/2011/20/contents",
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "CAT"
+    ],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4331,6 +4536,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4354,6 +4560,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4377,6 +4584,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4400,6 +4608,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4424,6 +4633,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4449,6 +4659,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4473,6 +4684,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4497,6 +4709,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4522,6 +4735,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4545,6 +4759,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4568,6 +4783,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4591,6 +4807,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4614,6 +4831,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4637,6 +4855,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4660,6 +4879,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4683,6 +4903,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4706,6 +4927,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The main benefit for people of working age who are on a low income or out of work. It is paid monthly.",
     "scope": [
       "rcvda",
@@ -4730,6 +4952,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4753,6 +4976,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4776,6 +5000,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4799,6 +5024,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4822,6 +5048,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4845,6 +5072,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4868,6 +5096,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4891,6 +5120,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4914,6 +5144,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4937,6 +5168,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4960,6 +5192,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -4983,6 +5216,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5006,6 +5240,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5029,6 +5264,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5052,6 +5288,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5075,6 +5312,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5098,6 +5336,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5123,6 +5362,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5148,6 +5388,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5173,6 +5414,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5197,6 +5439,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5221,6 +5464,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5245,6 +5489,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5268,6 +5513,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5293,6 +5539,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5317,6 +5564,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5340,6 +5588,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5363,6 +5612,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5387,6 +5637,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5410,6 +5661,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5433,6 +5685,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5457,6 +5710,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5481,6 +5735,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5505,6 +5760,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5528,6 +5784,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5551,6 +5808,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5574,6 +5832,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5597,6 +5856,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5620,6 +5880,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5646,6 +5907,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5669,6 +5931,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5692,6 +5955,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5715,6 +5979,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5739,6 +6004,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5762,6 +6028,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5785,6 +6052,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5808,6 +6076,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5833,6 +6102,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5856,6 +6126,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5879,6 +6150,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5902,6 +6174,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5925,6 +6198,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -5947,6 +6221,7 @@
     "org_ref": "Companies House GB-COH-03564138",
     "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/03564138",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A global mining business.",
     "scope": [
       "bof"
@@ -5972,6 +6247,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "An award-winning primary careers and enrichment programme, run in Redcar & Cleveland since 2021.",
     "scope": [
       "bof"
@@ -5995,6 +6271,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A large wind farm out at sea, off the North East coast.",
     "scope": [
       "bof"
@@ -6019,6 +6296,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "One of the three owners of Dogger Bank Wind Farm, and the one that runs it.",
     "scope": [
       "bof"
@@ -6041,6 +6319,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A separate Dogger Bank Wind Farm grant scheme. It gives up to £1,000 to community groups.",
     "scope": [
       "bof"
@@ -6063,6 +6342,7 @@
     "org_ref": "Companies House GB-COH-SC117119",
     "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/SC117119",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A renewable-energy company. One of the three owners of Dogger Bank Wind Farm.",
     "scope": [
       "bof"
@@ -6085,6 +6365,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Dogger Bank Wind Farm's giving programme for STEM education and careers.",
     "scope": [
       "bof"
@@ -6110,6 +6391,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "An offshore-wind company. One of the three owners of Dogger Bank Wind Farm.",
     "scope": [
       "bof"
@@ -6132,6 +6414,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The six steps at the heart of the programme. It runs in primary schools for children aged 7 to 11.",
     "scope": [
       "bof"
@@ -6154,6 +6437,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "What a career is, and what jobs there are in the local area.",
     "scope": [
       "bof"
@@ -6177,6 +6461,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The eight essential skills from the Skills Builder Universal Framework.",
     "scope": [
       "bof"
@@ -6199,6 +6484,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A first meeting with a local business or project.",
     "scope": [
       "bof"
@@ -6221,6 +6507,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A problem to solve or a design challenge, set by an employer.",
     "scope": [
       "bof"
@@ -6244,6 +6531,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Body language and how to speak well at work.",
     "scope": [
       "bof"
@@ -6266,6 +6554,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Real interviews with business partners, then feedback.",
     "scope": [
       "bof"
@@ -6288,6 +6577,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Extra activities beyond the six steps. They include Parliament Week and science and technology events.",
     "scope": [
       "bof"
@@ -6310,6 +6600,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A careers framework for Key Stage 2 (ages 7 to 11), made by the Career Development Institute.",
     "scope": [
       "bof"
@@ -6333,6 +6624,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The careers lessons taught in school.",
     "scope": [
       "bof"
@@ -6357,6 +6649,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The national standard for good careers guidance.",
     "scope": [
       "bof"
@@ -6381,6 +6674,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "An award for good primary careers work that local primary schools are working towards.",
     "scope": [
       "bof"
@@ -6403,6 +6697,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "One of the three main parts of the PSHE Association's plan of study.",
     "scope": [
       "bof"
@@ -6426,6 +6721,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A school subject in England about health, relationships, money and everyday life.",
     "scope": [
       "bof"
@@ -6448,6 +6744,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A skills framework built around eight essential skills.",
     "scope": [
       "bof"
@@ -6472,6 +6769,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The eight skills for work and life, set out in the Skills Builder Universal Framework.",
     "scope": [
       "bof"
@@ -6495,6 +6793,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The person who leads careers learning in a primary school. Primary schools do not have to have one, but it helps every child meet the world of work.",
     "scope": [
       "bof"
@@ -6517,6 +6816,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The general name for the person who leads careers learning in a school. In a primary school they are usually called a Careers Champion; in a secondary school, a Careers Leader.",
     "scope": [
       "bof"
@@ -6540,6 +6840,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The named person who leads a secondary school's careers plan. Every secondary school must have one by law.",
     "scope": [
       "bof"
@@ -6563,6 +6864,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The words the sector uses for pupils meeting the world of work.",
     "scope": [
       "bof"
@@ -6586,6 +6888,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The stage for the youngest children.",
     "scope": [
       "bof"
@@ -6611,6 +6914,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The primary years, roughly ages 7 to 11.",
     "scope": [
       "bof"
@@ -6635,6 +6939,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A way of teaching through role-play and inquiry.",
     "scope": [
       "bof"
@@ -6660,6 +6965,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Extra support for pupils with special educational needs or disabilities.",
     "scope": [
       "bof"
@@ -6684,6 +6990,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Work that helps pupils move from primary to secondary school.",
     "scope": [
       "bof"
@@ -6707,6 +7014,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The official survey of what people earn.",
     "scope": [
       "bof"
@@ -6731,6 +7039,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A short written account of one example of impact.",
     "scope": [
       "bof"
@@ -6756,6 +7065,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A measure of child poverty in an area.",
     "scope": [
       "bof"
@@ -6781,6 +7091,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Research on how skills affect future pay.",
     "scope": [
       "bof"
@@ -6805,6 +7116,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A survey run each term, before and after the work. It measures changes in how pupils explore careers.",
     "scope": [
       "bof"
@@ -6827,6 +7139,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A network that brings primary and secondary schools together.",
     "scope": [
       "bof"
@@ -6849,6 +7162,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A network of local employers who help shape and run the programme. It meets each term.",
     "scope": [
       "bof"
@@ -6871,6 +7185,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The main delivery network. It meets each term.",
     "scope": [
       "bof"
@@ -6893,6 +7208,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A network that supports the move up to secondary school.",
     "scope": [
       "bof"
@@ -6917,6 +7233,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A programme that helps primary schools make playtimes better, with more and better outdoor play.",
     "scope": [
       "bof"
@@ -6941,6 +7258,7 @@
     "org_ref": "findthatcharity org ID GB-NHS-0AR",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-NHS-0AR",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -6965,6 +7283,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D303",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D303",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -6990,6 +7309,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7014,6 +7334,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D9",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D9",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The government department in charge of transport, such as roads, railways and buses.",
     "scope": [
       "rcvda",
@@ -7039,6 +7360,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7063,6 +7385,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7087,6 +7410,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7111,6 +7435,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D38",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D38",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7136,6 +7461,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7160,6 +7486,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7183,6 +7510,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-PB190",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB190",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7207,6 +7535,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A big national survey that asks people in England how active they are.",
     "scope": [
       "rcvda",
@@ -7231,6 +7560,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-PB202",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB202",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7255,6 +7585,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D1117",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D1117",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7280,6 +7611,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-PB302",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PB302",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7304,7 +7636,10 @@
     "source_url": "https://www.bapen.org.uk/must-and-self-screening/introducing-must/",
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "MUST"
+    ],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7329,6 +7664,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7355,6 +7691,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-OT1266",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-OT1266",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7379,6 +7716,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7402,6 +7740,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7428,6 +7767,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7451,6 +7791,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7475,6 +7816,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-EA199",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-EA199",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7500,6 +7842,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-D7",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-D7",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7525,6 +7868,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7549,6 +7893,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7573,6 +7918,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7597,6 +7943,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7621,6 +7968,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1143037",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1143037",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7645,6 +7993,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7668,6 +8017,7 @@
     "org_ref": "findthatcharity org ID GB-GOVUK-college-of-policing",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOVUK-college-of-policing",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7691,6 +8041,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7714,6 +8065,7 @@
     "org_ref": "findthatcharity org ID GB-GOR-PC343",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-GOR-PC343",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7738,6 +8090,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7762,6 +8115,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7788,6 +8142,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7813,6 +8168,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-279057",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-279057",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7838,6 +8194,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1096071",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1096071",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7865,6 +8222,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1112414",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1112414",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The local Citizens Advice. It gives free help with money, benefits, debt and housing in Darlington, Redcar and Cleveland.",
     "scope": [
       "rcvda",
@@ -7889,6 +8247,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7913,6 +8272,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7939,6 +8299,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7963,7 +8324,10 @@
     "source_url": "https://www.who.int/",
     "org_ref": null,
     "org_ref_url": null,
-    "autolink": false,
+    "autolink": true,
+    "autolink_exclude": [
+      "WHO"
+    ],
     "plain": null,
     "scope": [
       "rcvda",
@@ -7990,6 +8354,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8014,6 +8379,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8038,6 +8404,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8062,6 +8429,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8086,6 +8454,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8110,6 +8479,7 @@
     "org_ref": "Companies House GB-COH-00008848",
     "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/00008848",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8134,6 +8504,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8158,6 +8529,7 @@
     "org_ref": "findthatcharity org ID GB-CHC-1186719",
     "org_ref_url": "https://findthatcharity.uk/orgid/GB-CHC-1186719",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8181,6 +8553,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8208,6 +8581,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8234,6 +8608,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8259,6 +8634,7 @@
     "org_ref": "Companies House GB-COH-02938084",
     "org_ref_url": "https://find-and-update.company-information.service.gov.uk/company/02938084",
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda",
@@ -8283,6 +8659,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Getting about by walking, wheeling or cycling instead of going by car.",
     "scope": [
       "tvat"
@@ -8306,6 +8683,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Getting about using a wheelchair, mobility scooter or other wheeled aid, at about walking speed.",
     "scope": [
       "tvat",
@@ -8330,6 +8708,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The government body that pays for and checks walking, wheeling and cycling schemes in England.",
     "scope": [
       "tvat"
@@ -8354,6 +8733,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The government's long-term plan for more walking and cycling in England, and the money to pay for it.",
     "scope": [
       "tvat"
@@ -8378,6 +8758,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A council's plan for which walking and cycling routes to build or improve over the next few years.",
     "scope": [
       "tvat"
@@ -8402,6 +8783,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The national guide to designing safe cycle lanes, junctions and bike parking.",
     "scope": [
       "tvat"
@@ -8425,6 +8807,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A network of signed routes across the UK for walking, wheeling and cycling.",
     "scope": [
       "tvat"
@@ -8448,6 +8831,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Cycle training, often run through schools, that teaches people how to ride safely on roads.",
     "scope": [
       "tvat"
@@ -8474,6 +8858,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A bike with a small electric motor that helps you as you pedal. You must be 14 or over to ride one.",
     "scope": [
       "tvat"
@@ -8500,6 +8885,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A bike made or changed so that disabled people can ride it, like a trike or a bike you pedal with your hands.",
     "scope": [
       "tvat"
@@ -8524,6 +8910,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A strong bike made for carrying shopping, goods or children.",
     "scope": [
       "tvat"
@@ -8548,6 +8935,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A metal hoop fixed in the ground that you can lock a bike to. Each one holds two bikes.",
     "scope": [
       "tvat"
@@ -8573,6 +8961,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A locked or staffed place to leave your bike, so it is safer from theft.",
     "scope": [
       "tvat"
@@ -8596,6 +8985,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Bike stands with a roof over them to keep bikes dry.",
     "scope": [
       "tvat"
@@ -8620,6 +9010,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A way to get a bike through your job and pay for it a bit at a time from your wages, saving tax.",
     "scope": [
       "tvat"
@@ -8643,6 +9034,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A Highway Code rule. People driving bigger, faster vehicles must take the most care, because they could cause the most harm.",
     "scope": [
       "tvat"
@@ -8666,6 +9058,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A traffic-light crossing that people walking and people on bikes can both use.",
     "scope": [
       "tvat"
@@ -8691,6 +9084,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A box painted at traffic lights where people on bikes can wait in front of cars.",
     "scope": [
       "tvat"
@@ -8715,6 +9109,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A path that people walking and people on bikes are both allowed to use.",
     "scope": [
       "tvat"
@@ -8739,6 +9134,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A public path you can walk, cycle or ride a horse along. People on bikes must give way to walkers and horses.",
     "scope": [
       "tvat"
@@ -8763,6 +9159,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A place where the kerb is lowered to road level, so wheelchairs, buggies and bikes can cross easily.",
     "scope": [
       "tvat",
@@ -8787,6 +9184,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "When people change how they travel, for example leaving the car at home and cycling instead.",
     "scope": [
       "tvat"
@@ -8813,6 +9211,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A small electric vehicle for people who find walking hard. Some can only go on pavements. Bigger ones can also use roads.",
     "scope": [
       "tvat",
@@ -8837,6 +9236,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A permit that lets disabled people park closer to where they are going.",
     "scope": [
       "tvat",
@@ -8862,6 +9262,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A wheelchair with big, wide tyres that can roll over sand. Someone usually pushes it for you.",
     "scope": [
       "bw"
@@ -8885,6 +9286,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A wheelchair made for rough ground, like grass, gravel, mud or sand.",
     "scope": [
       "bw"
@@ -8909,6 +9311,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A wheelchair that another person pushes, because the wheels are too small to push yourself.",
     "scope": [
       "bw"
@@ -8933,6 +9336,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Someone who looks after a family member or friend who needs help, without being paid for it.",
     "scope": [
       "bw"
@@ -8956,6 +9360,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A big accessible toilet with a hoist and a changing bench, for people who need more help than a normal accessible toilet gives.",
     "scope": [
       "bw"
@@ -8981,6 +9386,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A special key that opens locked accessible toilets around the UK.",
     "scope": [
       "bw"
@@ -9004,6 +9410,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Changes that organisations must make so disabled people can use their services, like adding a ramp.",
     "scope": [
       "bw"
@@ -9027,6 +9434,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A health condition or impairment that makes everyday tasks a lot harder, and has lasted or will probably last a year or more.",
     "scope": [
       "bw"
@@ -9050,6 +9458,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The charity that runs lifeboats and beach lifeguards around the UK coast.",
     "scope": [
       "bw"
@@ -9075,6 +9484,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Flags on the beach that show where it is safe to swim. Swim between the red and yellow flags. Never go in the sea when a red flag is flying.",
     "scope": [
       "bw"
@@ -9100,6 +9510,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The times when the sea comes in (high tide) and goes out (low tide). They change every day.",
     "scope": [
       "bw"
@@ -9124,6 +9535,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A wide, flat path that runs along the seafront.",
     "scope": [
       "bw"
@@ -9148,6 +9560,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A mat laid on the sand to make a firm path for wheelchairs and buggies.",
     "scope": [
       "bw"
@@ -9170,6 +9583,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "If you pay UK tax and say yes to Gift Aid, the charity gets an extra 25p from the government for every £1 you give.",
     "scope": [
       "bw",
@@ -9195,6 +9609,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Someone who gives their time to help, without being paid.",
     "scope": [
       "bw",
@@ -9219,6 +9634,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A group of local organisations working together so everyone can get good food.",
     "scope": [
       "fpt"
@@ -9244,6 +9660,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A national network that links food partnerships across the UK.",
     "scope": [
       "fpt"
@@ -9267,6 +9684,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Everything that gets food from the field to your plate, and what happens to what is left.",
     "scope": [
       "fpt"
@@ -9291,6 +9709,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Not being sure you can afford or get enough good food.",
     "scope": [
       "fpt"
@@ -9316,6 +9735,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A place that gives free emergency food to people in a crisis. You usually need a voucher from a support worker.",
     "scope": [
       "fpt"
@@ -9341,6 +9761,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A note from a support worker that lets you get food from a food bank.",
     "scope": [
       "fpt"
@@ -9367,6 +9788,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A bag of food from a food bank, with enough to make meals for a few days.",
     "scope": [
       "fpt"
@@ -9390,6 +9812,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A food bank run by a local group on its own, not as part of a big national network.",
     "scope": [
       "fpt"
@@ -9413,6 +9836,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A national charity that supports a big network of food banks.",
     "scope": [
       "fpt"
@@ -9436,6 +9860,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A network that links up local food banks that are not part of Trussell.",
     "scope": [
       "fpt"
@@ -9460,6 +9885,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Helping people get enough money to buy their own food, so they do not need a food bank.",
     "scope": [
       "fpt"
@@ -9485,6 +9911,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A shop selling food and basics at low prices, often for members.",
     "scope": [
       "fpt"
@@ -9510,6 +9937,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A food club. You pay a small amount each week and choose food worth a lot more.",
     "scope": [
       "fpt"
@@ -9533,6 +9961,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A low-cost shop selling spare food that would otherwise be thrown away.",
     "scope": [
       "fpt"
@@ -9556,6 +9985,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A fridge in a community space where anyone can take or leave spare food for free.",
     "scope": [
       "fpt"
@@ -9580,6 +10010,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Food that is still fine to eat but would be thrown away, so it is given away or sold cheaply instead.",
     "scope": [
       "fpt"
@@ -9603,6 +10034,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A charity that collects spare food from shops and factories and passes it to local groups.",
     "scope": [
       "fpt"
@@ -9628,6 +10060,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A free or cheap hot meal you can eat with other people at a community place.",
     "scope": [
       "fpt"
@@ -9653,6 +10086,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A shared garden where local people grow fruit and vegetables together.",
     "scope": [
       "fpt"
@@ -9677,6 +10111,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Free holiday clubs with healthy meals for children who get free school meals.",
     "scope": [
       "fpt"
@@ -9699,6 +10134,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "When children go hungry in the school holidays because there are no school dinners.",
     "scope": [
       "fpt"
@@ -9723,6 +10159,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Free school dinners for any child whose family gets Universal Credit, for children whose families get some other benefits, and for every child in Reception to Year 2.",
     "scope": [
       "fpt"
@@ -9747,6 +10184,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A free NHS payment card for families on some benefits, to buy milk, fruit and vegetables for young children.",
     "scope": [
       "fpt"
@@ -9770,6 +10208,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Government money that councils used (2021 to March 2026) to help families in need pay for food, energy and water.",
     "scope": [
       "fpt"
@@ -9793,6 +10232,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Government money that councils use to help people on a low income who hit a money crisis or can't afford the basics.",
     "scope": [
       "fpt"
@@ -9816,6 +10256,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A local group that owns land or buildings and runs them for the good of the community.",
     "scope": [
       "fpt"
@@ -9840,6 +10281,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A set of streets where cars can still get to every home, but cannot cut through, so the streets are quieter for walking and cycling.",
     "scope": [
       "tvat"
@@ -9863,6 +10305,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A road by a school that is closed to cars when children arrive and leave.",
     "scope": [
       "tvat"
@@ -9888,6 +10331,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Part of the road painted for bikes. Cars must not drive in it when it has a solid white line.",
     "scope": [
       "tvat"
@@ -9913,6 +10357,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A bike lane with a kerb or barrier between it and the cars.",
     "scope": [
       "tvat"
@@ -9937,6 +10382,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Bumpy paving at crossings and edges that people with sight loss can feel with their feet or a cane.",
     "scope": [
       "tvat",
@@ -9964,6 +10410,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A way to rent a bike for a short trip, often using a phone app.",
     "scope": [
       "tvat"
@@ -9990,6 +10437,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A path everyone has the right to use, shown on the council's official map.",
     "scope": [
       "tvat"
@@ -10013,6 +10461,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A council's plan to make public paths better for walkers, cyclists, horse riders and disabled people.",
     "scope": [
       "tvat"
@@ -10037,6 +10486,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The pavement next to a road. You must not cycle on it unless signs say bikes are allowed.",
     "scope": [
       "tvat"
@@ -10061,6 +10511,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A free or cheap session where someone checks your bike is safe and fixes small problems.",
     "scope": [
       "tvat"
@@ -10085,6 +10536,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A bigger toilet with rails and an alarm cord, made for disabled people.",
     "scope": [
       "bw"
@@ -10109,6 +10561,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Moving from one seat to another, like from your wheelchair into a beach wheelchair.",
     "scope": [
       "bw"
@@ -10133,6 +10586,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A sunflower lanyard or badge that shows someone has a disability you cannot see, and may need help or more time.",
     "scope": [
       "bw"
@@ -10156,6 +10610,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The idea that people are disabled by things like steps and attitudes, not by their bodies or minds.",
     "scope": [
       "bw"
@@ -10179,6 +10634,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A beach that is easier for disabled people to get to and enjoy.",
     "scope": [
       "bw"
@@ -10203,6 +10659,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A ramp down to the beach, first built for boats. It is often the way onto the sand with no steps.",
     "scope": [
       "bw"
@@ -10227,6 +10684,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A strong flow of water that pulls out to sea and can sweep people away from the beach.",
     "scope": [
       "bw"
@@ -10252,6 +10710,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The emergency service for the sea and coast. If someone is in trouble at the beach, call 999 and ask for the Coastguard.",
     "scope": [
       "bw"
@@ -10276,6 +10735,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Something that helps you get about, like a walking stick, a frame or a wheelchair.",
     "scope": [
       "bw",
@@ -10301,6 +10761,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A walking frame with wheels, brakes and often a seat.",
     "scope": [
       "bw"
@@ -10325,6 +10786,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "When a family cannot afford to heat their home properly, often because the home is hard to keep warm.",
     "scope": [
       "fpt"
@@ -10350,6 +10812,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A free, warm place to go in winter, often with a hot drink and company.",
     "scope": [
       "fpt"
@@ -10375,6 +10838,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A check to find out if you could get money or help you are not claiming yet.",
     "scope": [
       "fpt"
@@ -10397,6 +10861,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Extra money for older people on a low income. Getting it can help you get other support too.",
     "scope": [
       "fpt"
@@ -10422,6 +10887,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A discount on your council tax if you are on a low income.",
     "scope": [
       "fpt"
@@ -10447,6 +10913,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A score from 0 to 5 that shows how clean and safe a place that serves food is.",
     "scope": [
       "fpt"
@@ -10472,6 +10939,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Foods some people react badly to, like nuts or milk. Places that give out food must say if their food contains them.",
     "scope": [
       "fpt"
@@ -10498,6 +10966,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "'Use by' means do not eat it after that date. 'Best before' means it is still fine to eat after the date, but may not be as nice.",
     "scope": [
       "fpt"
@@ -10523,6 +10992,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A group where you learn to cook cheap, healthy meals, and often eat them together.",
     "scope": [
       "fpt"
@@ -10547,6 +11017,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "A group of people who club together to buy food in bulk, so it costs less.",
     "scope": [
       "fpt"
@@ -10570,6 +11041,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "The everyday NHS services you go to first, like a GP, pharmacy, dentist or optician.",
     "scope": [
       "rcvda"
@@ -10593,6 +11065,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "More specialist NHS care, usually at a hospital, that a GP or other service refers you to.",
     "scope": [
       "rcvda"
@@ -10616,6 +11089,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Hospital treatment for something serious, sudden or urgent.",
     "scope": [
       "rcvda"
@@ -10641,6 +11115,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": "Extra ring-fenced government money for drug and alcohol treatment, on top of the main public health grant.",
     "scope": [
       "rcvda"
@@ -10664,6 +11139,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr"
@@ -10691,6 +11167,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr"
@@ -10715,6 +11192,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -10737,6 +11215,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "clr.da"
@@ -10761,6 +11240,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10786,6 +11266,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10810,6 +11291,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10835,6 +11317,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10860,6 +11343,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10885,6 +11369,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10909,6 +11394,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10933,6 +11419,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10957,6 +11444,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -10981,6 +11469,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -11006,6 +11495,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -11030,6 +11520,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -11055,6 +11546,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -11079,6 +11571,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -11103,6 +11596,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -11126,6 +11620,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
@@ -11150,6 +11645,7 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
+    "autolink_exclude": [],
     "plain": null,
     "scope": [
       "rcvda"
