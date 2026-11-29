@@ -1,5 +1,11 @@
 # Changelog — rcvda-glossary
 
+## 2026-11-28 — Auto-link safe-flag (`autolink` + per-alias `autolink_exclude`)
+- Added an optional `autolink` field (default true) and a per-alias `autolink_exclude` list to the term schema, emitted into the per-lens feeds by `build.py` (`entry_json`). These govern only the website’s in-text glossary auto-link (rcvda-core tooltip facility); **no term or definition changed**, so the approved reports are unaffected.
+- Seeded `autolink_exclude` on 13 entries whose short token is an everyday English word (ACT, ASK, BOLD, DARE, DASH, DUTY, HI, NICE, NOT, NO, CAT, MUST, WHO) so the acronym is kept out of auto-link while the long-form still links. (`NO` quoted in YAML — a bare `NO` parses as boolean false.)
+- Rebuilt via `build.py`: estate master 470 entries, 12 lenses, no validation errors.
+- Deploy: commit + push; the `purge-jsdelivr` workflow refreshes the feeds automatically.
+
 ## 2026-11-05 — Research-method terms added (clr): Literature Review, Desktop Review
 - **Literature Review** (`literature-review`, `type: method`, scope `clr`, `agreed: y`): added — the desk-based review method restricted to academic and research evidence, using a stated search strategy and inclusion criteria, with critical appraisal and synthesis; ranges from a narrative review to a full systematic review. Sourced to Grant and Booth (2009), *A typology of reviews* (Health Information and Libraries Journal, 26(2), 91–108). Context note (clr) cross-links to `[[Desktop Review]]`.
 - **Desktop Review** (`desktop-review`, `type: method`, scope `clr`, `agreed: y`): added — the broad desk-based method drawing solely on existing material (published and grey literature; policy and government documents; administrative and statistical data; organisational reports), with no new primary data from fieldwork, surveys or interviews. Aliases: Desk Review, Desk-based Research, Desk Research. Sourced to INTRAC (2017), *Secondary data sources* (M&E Universe series) — "desktop review" being the applied name for secondary / desk-based research. Context note (clr) cross-links to `[[Literature Review]]`.
