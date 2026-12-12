@@ -1,5 +1,13 @@
 # Changelog — rcvda-glossary
 
+## 2026-12-12 — Suspensions & exclusions terms added (rcvda, clr, bof)
+- Added 8 education terms for the suspensions & exclusions dashboard, scope `rcvda, clr, bof`, `agreed: y`: Suspension, Permanent exclusion, Suspension rate, One or more suspension rate, Persistent disruptive behaviour, Special educational needs, Education, Health and Care plan, SEN support. Statutory terms sourced to legislation.gov.uk / DfE statutory guidance; the two rate measures to the DfE pupil exclusion statistics methodology.
+- `special-educational-needs` (SEN, Children and Families Act 2014 s.20) kept distinct from the existing `send` (SEND, Part 3); the `SEND` alias stays on `send` and is not duplicated here.
+- Existing `free-school-meals` (fpt) and `fsm-ever` (rcvda) left unchanged.
+- Rebuilt via `build.py`: no validation errors.
+- Deploy: commit + push so the jsDelivr feeds refresh (allow for CDN cache lag).
+
+
 ## 2026-11-28 — Auto-link safe-flag (`autolink` + per-alias `autolink_exclude`)
 - Added an optional `autolink` field (default true) and a per-alias `autolink_exclude` list to the term schema, emitted into the per-lens feeds by `build.py` (`entry_json`). These govern only the website’s in-text glossary auto-link (rcvda-core tooltip facility); **no term or definition changed**, so the approved reports are unaffected.
 - Seeded `autolink_exclude` on 13 entries whose short token is an everyday English word (ACT, ASK, BOLD, DARE, DASH, DUTY, HI, NICE, NOT, NO, CAT, MUST, WHO) so the acronym is kept out of auto-link while the long-form still links. (`NO` quoted in YAML — a bare `NO` parses as boolean false.)

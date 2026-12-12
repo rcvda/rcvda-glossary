@@ -11826,5 +11826,216 @@
     ],
     "context_notes": {},
     "overrides": {}
+  },
+  {
+    "id": "suspension",
+    "term": "Suspension",
+    "abbr": null,
+    "full_term": "Suspension",
+    "aliases": [
+      "suspension",
+      "suspensions",
+      "fixed-period exclusion",
+      "fixed term exclusion"
+    ],
+    "type": "statutory",
+    "definition": "The removal of a pupil from school for a fixed number of school days, after which the pupil returns; the measure legislation calls a fixed-period exclusion.",
+    "source": "Education Act 2002, s.51A; DfE statutory guidance, Suspension and permanent exclusion",
+    "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": "When a pupil is told to stay away from school for a set number of days and then comes back.",
+    "scope": [
+      "rcvda",
+      "clr",
+      "bof"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "permanent-exclusion",
+    "term": "Permanent exclusion",
+    "abbr": null,
+    "full_term": "Permanent exclusion",
+    "aliases": [
+      "permanent exclusion",
+      "permanently excluded",
+      "expulsion"
+    ],
+    "type": "statutory",
+    "definition": "The removal of a pupil from a school on a permanent basis, so the pupil may not return; the most serious disciplinary sanction, decided by the headteacher.",
+    "source": "Education Act 2002, s.51A; DfE statutory guidance, Suspension and permanent exclusion",
+    "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": "When a pupil is told they can never go back to that school. It is the most serious punishment a school can give.",
+    "scope": [
+      "rcvda",
+      "clr",
+      "bof"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "suspension-rate",
+    "term": "Suspension rate",
+    "abbr": null,
+    "full_term": "Suspension rate",
+    "aliases": [
+      "suspension rate"
+    ],
+    "type": "substantive",
+    "definition": "A Department for Education measure: the number of suspensions in a period expressed as a percentage of the number of pupil enrolments. Because a pupil can be suspended more than once, the rate can exceed the share of pupils.",
+    "source": "DfE, Pupil exclusion statistics methodology",
+    "source_url": "https://explore-education-statistics.service.gov.uk/methodology/pupil-exclusion-statistics-methodology",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": "How many suspensions a school or area gives out, counted for every 100 pupils.",
+    "scope": [
+      "rcvda",
+      "clr",
+      "bof"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "one-plus-suspension-rate",
+    "term": "One or more suspension rate",
+    "abbr": null,
+    "full_term": "One or more suspension rate",
+    "aliases": [
+      "one or more suspension rate",
+      "one plus suspension rate",
+      "pupils suspended at least once"
+    ],
+    "type": "substantive",
+    "definition": "A Department for Education measure: the percentage of pupil enrolments that received one or more suspensions in the period. It counts the pupils affected, not the number of suspensions.",
+    "source": "DfE, Pupil exclusion statistics methodology",
+    "source_url": "https://explore-education-statistics.service.gov.uk/methodology/pupil-exclusion-statistics-methodology",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": "Out of every 100 pupils, how many were suspended at least once.",
+    "scope": [
+      "rcvda",
+      "clr",
+      "bof"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "persistent-disruptive-behaviour",
+    "term": "Persistent disruptive behaviour",
+    "abbr": null,
+    "full_term": "Persistent disruptive behaviour",
+    "aliases": [
+      "persistent disruptive behaviour"
+    ],
+    "type": "substantive",
+    "definition": "A recorded reason for suspension or permanent exclusion: behaviour that persistently and seriously disrupts teaching, learning, or the orderly running of the school. It is the most commonly recorded reason for suspension.",
+    "source": "DfE statutory guidance, Suspension and permanent exclusion",
+    "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": "Behaviour that keeps getting in the way of lessons or the running of the school. It is the most common reason pupils are suspended.",
+    "scope": [
+      "rcvda",
+      "clr",
+      "bof"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "special-educational-needs",
+    "term": "Special educational needs",
+    "abbr": "SEN",
+    "full_term": "Special educational needs",
+    "aliases": [
+      "special educational needs",
+      "SEN"
+    ],
+    "type": "statutory",
+    "definition": "A child or young person has special educational needs if they have a learning difficulty or disability that calls for special educational provision to be made for them.",
+    "source": "Children and Families Act 2014, s.20",
+    "source_url": "https://www.legislation.gov.uk/ukpga/2014/6/section/20",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": "When a child needs extra or different help to learn because of a learning difficulty or disability.",
+    "scope": [
+      "rcvda",
+      "clr",
+      "bof"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "ehc-plan",
+    "term": "Education, Health and Care plan",
+    "abbr": "EHC plan",
+    "full_term": "Education, Health and Care plan",
+    "aliases": [
+      "Education, Health and Care plan",
+      "EHC plan",
+      "EHCP",
+      "EHC plans"
+    ],
+    "type": "statutory",
+    "definition": "A legal document, maintained by a local authority, that sets out a child or young person's special educational, health and social care needs and the provision required to meet them.",
+    "source": "Children and Families Act 2014, s.37",
+    "source_url": "https://www.legislation.gov.uk/ukpga/2014/6/section/37",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": "A legal document that lists a child's needs and the help they must get at school and from health and care services.",
+    "scope": [
+      "rcvda",
+      "clr",
+      "bof"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "sen-support",
+    "term": "SEN support",
+    "abbr": null,
+    "full_term": "SEN support",
+    "aliases": [
+      "SEN support"
+    ],
+    "type": "substantive",
+    "definition": "Special educational provision made by a mainstream school for a pupil with special educational needs who does not have an Education, Health and Care plan.",
+    "source": "DfE and DoH, Special educational needs and disability code of practice: 0 to 25 years",
+    "source_url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": "Extra help a mainstream school gives a pupil with special educational needs who does not have an EHC plan.",
+    "scope": [
+      "rcvda",
+      "clr",
+      "bof"
+    ],
+    "context_notes": {},
+    "overrides": {}
   }
 ]

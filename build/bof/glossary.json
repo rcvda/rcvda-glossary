@@ -1091,6 +1091,185 @@
       "groups": [
         "Frameworks and accreditation"
       ]
+    },
+    {
+      "id": "suspension",
+      "term": "Suspension",
+      "abbr": null,
+      "full_term": "Suspension",
+      "aliases": [
+        "suspension",
+        "suspensions",
+        "fixed-period exclusion",
+        "fixed term exclusion"
+      ],
+      "type": "statutory",
+      "definition": "When a pupil is told to stay away from school for a set number of days and then comes back.",
+      "source": "Education Act 2002, s.51A; DfE statutory guidance, Suspension and permanent exclusion",
+      "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "permanent-exclusion",
+      "term": "Permanent exclusion",
+      "abbr": null,
+      "full_term": "Permanent exclusion",
+      "aliases": [
+        "permanent exclusion",
+        "permanently excluded",
+        "expulsion"
+      ],
+      "type": "statutory",
+      "definition": "When a pupil is told they can never go back to that school. It is the most serious punishment a school can give.",
+      "source": "Education Act 2002, s.51A; DfE statutory guidance, Suspension and permanent exclusion",
+      "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "suspension-rate",
+      "term": "Suspension rate",
+      "abbr": null,
+      "full_term": "Suspension rate",
+      "aliases": [
+        "suspension rate"
+      ],
+      "type": "substantive",
+      "definition": "How many suspensions a school or area gives out, counted for every 100 pupils.",
+      "source": "DfE, Pupil exclusion statistics methodology",
+      "source_url": "https://explore-education-statistics.service.gov.uk/methodology/pupil-exclusion-statistics-methodology",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "one-plus-suspension-rate",
+      "term": "One or more suspension rate",
+      "abbr": null,
+      "full_term": "One or more suspension rate",
+      "aliases": [
+        "one or more suspension rate",
+        "one plus suspension rate",
+        "pupils suspended at least once"
+      ],
+      "type": "substantive",
+      "definition": "Out of every 100 pupils, how many were suspended at least once.",
+      "source": "DfE, Pupil exclusion statistics methodology",
+      "source_url": "https://explore-education-statistics.service.gov.uk/methodology/pupil-exclusion-statistics-methodology",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": "One-plus suspension rate",
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "persistent-disruptive-behaviour",
+      "term": "Persistent disruptive behaviour",
+      "abbr": null,
+      "full_term": "Persistent disruptive behaviour",
+      "aliases": [
+        "persistent disruptive behaviour"
+      ],
+      "type": "substantive",
+      "definition": "Behaviour that keeps getting in the way of lessons or the running of the school. It is the most common reason pupils are suspended.",
+      "source": "DfE statutory guidance, Suspension and permanent exclusion",
+      "source_url": "https://www.gov.uk/government/publications/school-exclusion",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "special-educational-needs",
+      "term": "Special educational needs",
+      "abbr": "SEN",
+      "full_term": "Special educational needs",
+      "aliases": [
+        "special educational needs",
+        "SEN"
+      ],
+      "type": "statutory",
+      "definition": "When a child needs extra or different help to learn because of a learning difficulty or disability.",
+      "source": "Children and Families Act 2014, s.20",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/6/section/20",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "ehc-plan",
+      "term": "Education, Health and Care plan",
+      "abbr": "EHC plan",
+      "full_term": "Education, Health and Care plan",
+      "aliases": [
+        "Education, Health and Care plan",
+        "EHC plan",
+        "EHCP",
+        "EHC plans"
+      ],
+      "type": "statutory",
+      "definition": "A legal document that lists a child's needs and the help they must get at school and from health and care services.",
+      "source": "Children and Families Act 2014, s.37",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/6/section/37",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
+      "id": "sen-support",
+      "term": "SEN support",
+      "abbr": null,
+      "full_term": "SEN support",
+      "aliases": [
+        "SEN support"
+      ],
+      "type": "substantive",
+      "definition": "Extra help a mainstream school gives a pupil with special educational needs who does not have an EHC plan.",
+      "source": "DfE and DoH, Special educational needs and disability code of practice: 0 to 25 years",
+      "source_url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
     }
   ]
 }
