@@ -1,10 +1,10 @@
 # RCVDA organisation-wide glossary — glossary
 
-Lens of the RCVDA estate glossary for **RCVDA organisation-wide glossary** (199 terms, authoritative register). Generated from `glossary.yml`; do not edit by hand.
+Lens of the RCVDA estate glossary for **RCVDA organisation-wide glossary** (200 terms, authoritative register). Generated from `glossary.yml`; do not edit by hand.
 
 > **Source of truth:** [`glossary.yml`](glossary.yml). Do not edit this README by hand — edit `glossary.yml` and run `python3 build.py`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-The glossary is in two parts: an **Abbreviations** list (124 short forms, each with the words it stands for, its source and its organisation reference where one exists) and the **Glossary of terms** (199 entries, each defined once under its spelt-out name with a type and an authoritative source). A term that has an abbreviation is defined in the terms section; the abbreviation points to it. Statutory terms link to the exact section on legislation.gov.uk.
+The glossary is in two parts: an **Abbreviations** list (125 short forms, each with the words it stands for, its source and its organisation reference where one exists) and the **Glossary of terms** (200 entries, each defined once under its spelt-out name with a type and an authoritative source). A term that has an abbreviation is defined in the terms section; the abbreviation points to it. Statutory terms link to the exact section on legislation.gov.uk.
 
 ## Abbreviations
 
@@ -47,6 +47,7 @@ The glossary is in two parts: an **Abbreviations** list (124 short forms, each w
 | **EA** | Environment Agency | [GOV.UK — Environment Agency](https://www.gov.uk/government/organisations/environment-agency) | [findthatcharity org ID GB-GOR-EA199](https://findthatcharity.uk/orgid/GB-GOR-EA199) |
 | **EHC plan** | Education, Health and Care plan | [Children and Families Act 2014, s.37](https://www.legislation.gov.uk/ukpga/2014/6/section/37) | — |
 | **ESG** | Environmental, Social and Governance | Common sector usage. | — |
+| **FSM** | Free school meals | [GOV.UK — Apply for free school meals](https://www.gov.uk/apply-free-school-meals) | — |
 | **FSM6** | Ever eligible for free school meals (last 6 years) | [DfE — Schools, pupils and their characteristics](https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics) | — |
 | **GVA** | Gross Value Added | [Office for National Statistics](https://www.ons.gov.uk/economy/grossvalueaddedgva) | — |
 | **HHA** | Heat-Health Alert | [UK Health Security Agency — Weather-Health Alerting System](https://www.gov.uk/guidance/weather-health-alerting-system) | — |
@@ -210,6 +211,7 @@ Types: *Statutory terms* — Rooted in an Act of Parliament; the source links to
 | **Environmental, Social and Governance** | ESG | substantive | A framework of environmental, social and governance criteria used to assess an organisation's wider impact and responsible practice. | Common sector usage. | — |
 | **Ever eligible for free school meals (last 6 years)** | FSM6 | substantive | Pupils known to have been eligible for free school meals at any time during the previous six years (including those currently eligible) — the standard broad measure of disadvantage in school data, wider than current free-school-meals eligibility. | [DfE — Schools, pupils and their characteristics](https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics) | — |
 | **First-tier Tribunal (Mental Health)** |  | legal-term | The independent judicial body that reviews whether a person's detention or community treatment under the Mental Health Act is still justified and can order their discharge; in England it is the First-tier Tribunal (Mental Health). | [Mental Health Act 1983, Part V](https://www.legislation.gov.uk/ukpga/1983/20/part/V) | — |
+| **Free school meals** | FSM | statutory | Meals provided free at school. In England, pupils are eligible if their household receives Universal Credit (from September 2026, with no earnings threshold) or certain other qualifying benefits; all infant pupils (Reception to Year 2) in state-funded schools also receive free meals. | [GOV.UK — Apply for free school meals](https://www.gov.uk/apply-free-school-meals) | — |
 | **Friendly Society** |  | legal-term | A mutual association providing its members with financial protection such as insurance, savings or benefits during sickness, retirement or bereavement. Newer societies incorporate under the Friendly Societies Act 1992; older registered societies fall under the Friendly Societies Act 1974. | [Friendly Societies Act 1992; Friendly Societies Act 1974](https://www.legislation.gov.uk/ukpga/1992/40/contents) | — |
 | **Fuel poverty statistics (England)** |  | substantive | Official statistics on the number and proportion of households in fuel poverty in England, available by local area, published by the Department for Energy Security and Net Zero (DESNZ). | [DESNZ (GOV.UK) — Fuel poverty statistics](https://www.gov.uk/government/collections/fuel-poverty-statistics) | — |
 | **GOV.UK** |  | substantive | The single UK government website through which departments publish services, guidance and official statistics. | [GOV.UK](https://www.gov.uk/) | — |

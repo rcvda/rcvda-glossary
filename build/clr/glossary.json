@@ -3515,6 +3515,29 @@
       "groups": null
     },
     {
+      "id": "free-school-meals",
+      "term": "Free school meals",
+      "abbr": "FSM",
+      "full_term": "Free school meals",
+      "aliases": [
+        "Free school meals",
+        "FSM",
+        "school dinners"
+      ],
+      "type": "statutory",
+      "definition": "Meals provided free at school. In England, pupils are eligible if their household receives Universal Credit (from September 2026, with no earnings threshold) or certain other qualifying benefits; all infant pupils (Reception to Year 2) in state-funded schools also receive free meals.",
+      "source": "GOV.UK — Apply for free school meals",
+      "source_url": "https://www.gov.uk/apply-free-school-meals",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
       "id": "literature-review",
       "term": "Literature Review",
       "abbr": null,

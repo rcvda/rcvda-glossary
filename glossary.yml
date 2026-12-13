@@ -8279,6 +8279,9 @@
   org_ref_url:
   scope:
   - fpt
+  - rcvda
+  - clr
+  - bof
   note: ''
   agreed: y
   plain: "Free school dinners for any child whose family gets Universal Credit, for children whose families get some other benefits, and for every child in Reception to Year 2."

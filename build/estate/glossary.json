@@ -10162,7 +10162,10 @@
     "autolink_exclude": [],
     "plain": "Free school dinners for any child whose family gets Universal Credit, for children whose families get some other benefits, and for every child in Reception to Year 2.",
     "scope": [
-      "fpt"
+      "fpt",
+      "rcvda",
+      "clr",
+      "bof"
     ],
     "context_notes": {},
     "overrides": {}

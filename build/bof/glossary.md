@@ -1,10 +1,10 @@
 # Building Our Futures glossary — glossary
 
-Lens of the RCVDA estate glossary for **Building Our Futures glossary** (54 terms, plain register). Generated from `glossary.yml`; do not edit by hand.
+Lens of the RCVDA estate glossary for **Building Our Futures glossary** (55 terms, plain register). Generated from `glossary.yml`; do not edit by hand.
 
 > **Source of truth:** [`glossary.yml`](glossary.yml). Do not edit this README by hand — edit `glossary.yml` and run `python3 build.py`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-The glossary is in two parts: an **Abbreviations** list (15 short forms, each with the words it stands for, its source and its organisation reference where one exists) and the **Glossary of terms** (54 entries, each defined once under its spelt-out name with a type and an authoritative source). A term that has an abbreviation is defined in the terms section; the abbreviation points to it. Statutory terms link to the exact section on legislation.gov.uk.
+The glossary is in two parts: an **Abbreviations** list (16 short forms, each with the words it stands for, its source and its organisation reference where one exists) and the **Glossary of terms** (55 entries, each defined once under its spelt-out name with a type and an authoritative source). A term that has an abbreviation is defined in the terms section; the abbreviation points to it. Statutory terms link to the exact section on legislation.gov.uk.
 
 ## Abbreviations
 
@@ -16,6 +16,7 @@ The glossary is in two parts: an **Abbreviations** list (15 short forms, each wi
 | **DBWF** | Dogger Bank Wind Farm | [Dogger Bank Wind Farm](https://doggerbank.com/) | — |
 | **EHC plan** | Education, Health and Care plan | [Children and Families Act 2014, s.37](https://www.legislation.gov.uk/ukpga/2014/6/section/37) | — |
 | **EYFS** | Early Years Foundation Stage | [DfE — Statutory framework for the early years foundation stage](https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2) | — |
+| **FSM** | Free school meals | [GOV.UK — Apply for free school meals](https://www.gov.uk/apply-free-school-meals) | — |
 | **IDACI** | Income Deprivation Affecting Children Index | [MHCLG — English indices of deprivation 2019](https://www.gov.uk/government/statistics/english-indices-of-deprivation-2019) | — |
 | **KPI** | Key Performance Indicator | Standard performance-management term. | — |
 | **KS2** | Key Stage 2 | [National curriculum in England](https://www.gov.uk/government/collections/national-curriculum) | — |
@@ -53,6 +54,7 @@ Types: *Statutory terms* — Rooted in an Act of Parliament; the source links to
 | **Enrichment offer** |  | local-programme | Extra activities beyond the six steps. They include Parliament Week and science and technology events. | RCVDA — Building our Futures programme. | — |
 | **Equinor** |  | organisation | One of the three owners of Dogger Bank Wind Farm, and the one that runs it. | [Equinor](https://www.equinor.com/) | — |
 | **Essential Skills** |  | local-programme | The eight essential skills from the Skills Builder Universal Framework. | RCVDA — Building our Futures programme. | — |
+| **Free school meals** | FSM | statutory | Free school dinners for any child whose family gets Universal Credit, for children whose families get some other benefits, and for every child in Reception to Year 2. | [GOV.UK — Apply for free school meals](https://www.gov.uk/apply-free-school-meals) | — |
 | **Gatsby Benchmarks** |  | substantive | The national standard for good careers guidance. Building our Futures follows it. | [The Gatsby Foundation](https://www.gatsbybenchmarks.org.uk/) | — |
 | **Income Deprivation Affecting Children Index** | IDACI | substantive | A measure of child poverty in an area. Building our Futures uses it to choose which schools to work with first. | [MHCLG — English indices of deprivation 2019](https://www.gov.uk/government/statistics/english-indices-of-deprivation-2019) | — |
 | **Interview Skills & Communication** |  | local-programme | Body language and how to speak well at work. | RCVDA — Building our Futures programme. | — |

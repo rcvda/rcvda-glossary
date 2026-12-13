@@ -1093,6 +1093,29 @@
       ]
     },
     {
+      "id": "free-school-meals",
+      "term": "Free school meals",
+      "abbr": "FSM",
+      "full_term": "Free school meals",
+      "aliases": [
+        "Free school meals",
+        "FSM",
+        "school dinners"
+      ],
+      "type": "statutory",
+      "definition": "Free school dinners for any child whose family gets Universal Credit, for children whose families get some other benefits, and for every child in Reception to Year 2.",
+      "source": "GOV.UK — Apply for free school meals",
+      "source_url": "https://www.gov.uk/apply-free-school-meals",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
       "id": "suspension",
       "term": "Suspension",
       "abbr": null,
