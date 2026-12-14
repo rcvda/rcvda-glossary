@@ -5392,10 +5392,9 @@
     Gatsby Benchmarks. Secondary schools and academies in England must appoint one.
   plain: The named person who leads a secondary school's careers plan. Every secondary school must 
     have one by law.
-  source: DfE, Careers guidance and access for education and training providers (statutory 
-    guidance).
-  source_url:
-  org_ref: ''
+  source: "Education Act 1997, s.42A — provision of careers guidance in schools in England"
+  source_url: https://www.legislation.gov.uk/ukpga/1997/44/section/42A
+  org_ref: "DfE — Careers guidance and access for education and training providers (statutory guidance)"
   org_ref_url:
   scope:
   - bof
@@ -5430,10 +5429,10 @@
   type: statutory
   definition: The statutory stage of learning and development for children from birth to age 5.
   plain: The stage for the youngest children.
-  source: DfE — Statutory framework for the early years foundation stage
-  source_url: https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2
-  org_ref: ''
-  org_ref_url:
+  source: "Childcare Act 2006, s.39 — the Early Years Foundation Stage"
+  source_url: https://www.legislation.gov.uk/ukpga/2006/21/section/39
+  org_ref: "DfE — Statutory framework for the early years foundation stage"
+  org_ref_url: https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2
   scope:
   - bof
   agreed: y
@@ -5451,10 +5450,10 @@
   definition: The stage of the national curriculum for pupils in school years 3 to 6 (roughly ages 7
     to 11).
   plain: The primary years, roughly ages 7 to 11.
-  source: National curriculum in England
-  source_url: https://www.gov.uk/government/collections/national-curriculum
-  org_ref: ''
-  org_ref_url:
+  source: "Education Act 2002, Part 6 (ss.76–87) — the National Curriculum and key stages"
+  source_url: https://www.legislation.gov.uk/ukpga/2002/32/part/6
+  org_ref: "DfE — National curriculum in England"
+  org_ref_url: https://www.gov.uk/government/collections/national-curriculum
   scope:
   - bof
   agreed: y
@@ -8723,10 +8722,10 @@
   definition: In England, a household is fuel poor if it lives in a home with an energy-efficiency 
     rating of band D or below and, after paying for the energy it needs, would be left with an 
     income below the poverty line (the Low Income Low Energy Efficiency measure).
-  source: Department for Energy Security and Net Zero — Fuel poverty statistics
-  source_url: https://www.gov.uk/government/collections/fuel-poverty-statistics
-  org_ref: ''
-  org_ref_url:
+  source: "Warm Homes and Energy Conservation Act 2000, s.1 — statutory definition and strategy"
+  source_url: https://www.legislation.gov.uk/ukpga/2000/31/section/1
+  org_ref: "DESNZ — Fuel poverty statistics"
+  org_ref_url: https://www.gov.uk/government/collections/fuel-poverty-statistics
   scope:
   - fpt
   note: ''
@@ -9450,10 +9449,10 @@
   aliases: Key stage 4|KS4
   type: substantive
   definition: The final phase of secondary education in England — years 10 and 11, typically ages 14 to 16 — ending with General Certificate of Secondary Education (GCSE) examinations.
-  source: gov.uk — The national curriculum
-  source_url: https://www.gov.uk/national-curriculum
-  org_ref: ''
-  org_ref_url: null
+  source: "Education Act 2002, Part 6 (ss.76–87) — the National Curriculum and key stages"
+  source_url: https://www.legislation.gov.uk/ukpga/2002/32/part/6
+  org_ref: "gov.uk — The national curriculum"
+  org_ref_url: https://www.gov.uk/national-curriculum
   scope:
   - rcvda
   note: ''
@@ -9640,3 +9639,267 @@
     rcvda:
     - Terms
     - Employment & skills
+- term: Alternative provision
+  id: alternative-provision
+  abbr: AP
+  full_term: Alternative provision
+  aliases: Alternative provision|AP|alternative provision
+  type: statutory
+  definition: "Education arranged by a local authority or a school for pupils who, because of exclusion, illness or other reasons, would not otherwise receive suitable education — for example in a pupil referral unit, an alternative provision academy, or with an independent provider. In England the duty to arrange it rests with the local authority under section 19 of the Education Act 1996."
+  source: "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere"
+  source_url: https://www.legislation.gov.uk/ukpga/1996/56/section/19
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "Education for children who cannot be in a mainstream school, for example after exclusion or during illness."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Pupil referral unit
+  id: pupil-referral-unit
+  abbr: PRU
+  full_term: Pupil referral unit
+  aliases: Pupil referral unit|PRU|pupil referral unit
+  type: statutory
+  definition: "A type of school maintained by a local authority to educate children who cannot attend a mainstream or special school — for example because of exclusion, illness or behavioural need. Pupil referral units are established under section 19 of (and Schedule 1 to) the Education Act 1996 and, as maintained provision, remain under the local authority."
+  source: "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere (and Sch. 1)"
+  source_url: https://www.legislation.gov.uk/ukpga/1996/56/section/19
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "A local-authority school for children who cannot attend an ordinary school."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Alternative provision academy
+  id: alternative-provision-academy
+  abbr: ''
+  full_term: Alternative provision academy
+  aliases: Alternative provision academy|AP academy|alternative provision academy
+  type: statutory
+  definition: "An academy, independent of the local authority, that mainly provides alternative provision — education for pupils who, because of exclusion, illness or other reasons, would not otherwise receive suitable education. Established under section 1C of the Academies Act 2010; it serves the same purpose as a maintained pupil referral unit but runs under a funding agreement with the Secretary of State rather than under the local authority."
+  source: "Academies Act 2010, s.1C — alternative provision Academies"
+  source_url: https://www.legislation.gov.uk/ukpga/2010/32/section/1C
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "An alternative-provision school run as an academy rather than by the local council."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Hospital education
+  id: hospital-education
+  abbr: ''
+  full_term: Hospital education
+  aliases: Hospital education|hospital education|hospital school
+  type: statutory
+  definition: "Education arranged for children and young people who cannot attend school because they are receiving treatment in hospital or are otherwise too unwell to attend — part of the local authority's duty under section 19 of the Education Act 1996 to arrange suitable education for children who are out of school for reasons of health."
+  source: "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere"
+  source_url: https://www.legislation.gov.uk/ukpga/1996/56/section/19
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "Teaching for children who are too ill to go to school, often while they are in hospital."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Section 251
+  id: section-251
+  abbr: ''
+  full_term: Section 251 (Apprenticeships, Skills, Children and Learning Act 2009)
+  aliases: Section 251|s.251|s251|Section 251 outturn|Section 251 budget|s251 outturn
+  type: statutory
+  definition: "The statutory return through which every English local authority reports its planned (budget) and actual (outturn) education spending to the Department for Education, broken down by service line — including spending on alternative provision, pupil referral units and independent placements. Named after section 251 of the Apprenticeships, Skills, Children and Learning Act 2009, under which the Secretary of State requires the information."
+  source: "Apprenticeships, Skills, Children and Learning Act 2009, s.251 — information about planned and actual expenditure"
+  source_url: https://www.legislation.gov.uk/ukpga/2009/22/section/251
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "The yearly return where each council reports to government what it planned to spend, and what it actually spent, on education."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Dedicated Schools Grant
+  id: dedicated-schools-grant
+  abbr: DSG
+  full_term: Dedicated Schools Grant
+  aliases: Dedicated Schools Grant|DSG|dedicated schools grant
+  type: statutory
+  definition: "The ring-fenced government grant that funds local authorities' schools provision in England, paid in four blocks — schools, central school services, early years, and high needs. The high needs block funds alternative provision and provision for special educational needs. The grant is made under section 14 of the Education Act 2002 and is subject to annual conditions of grant."
+  source: "Education Act 2002, s.14 — power to give financial assistance for purposes related to education"
+  source_url: https://www.legislation.gov.uk/ukpga/2002/32/section/14
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "The main government grant that pays for local schools, including special and alternative provision."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: High needs funding
+  id: high-needs-funding
+  abbr: ''
+  full_term: High needs funding
+  aliases: High needs funding|high needs funding|high needs block
+  type: substantive
+  definition: "The block of the Dedicated Schools Grant that funds provision for children and young people with special educational needs and disabilities, and those in alternative provision — covering place funding, top-up funding, and services the local authority delivers directly. It is allocated to local authorities, who distribute it to schools, colleges and other settings."
+  source: "DfE — High needs funding: operational guide"
+  source_url: https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "The part of school funding meant for children with the greatest additional needs, including those not in a mainstream school."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Place funding
+  id: place-funding
+  abbr: ''
+  full_term: Place funding
+  aliases: Place funding|place funding|base place funding|place-plus
+  type: substantive
+  definition: "The fixed element of high needs funding that pays for a commissioned place in a special school, alternative provision setting or college — set nationally at £10,000 per place per year. It funds the place whether or not it is filled; the additional cost of an individual pupil above this is met through top-up funding."
+  source: "DfE — High needs funding: operational guide"
+  source_url: https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "A fixed £10,000 a year that funds a place in a special or alternative school, before any extra for the individual child."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Top-up funding
+  id: top-up-funding
+  abbr: ''
+  full_term: Top-up funding
+  aliases: Top-up funding|top-up funding|topup|top up funding
+  type: substantive
+  definition: "The per-pupil high needs funding paid by the commissioning local authority to a school, college or alternative provision setting on top of the £10,000 base place, to meet the additional cost of educating an individual child or young person. It follows the pupil, so a placement outside the home authority is funded by the authority that placed them."
+  source: "DfE — High needs funding: operational guide"
+  source_url: https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "Extra money a council pays, on top of the fixed place funding, for the particular needs of one child."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Recoupment
+  id: recoupment
+  abbr: ''
+  full_term: Recoupment
+  aliases: Recoupment|recoupment|recouped
+  type: substantive
+  definition: "The mechanism by which the cost of a high needs place follows a pupil between local authority areas — the authority responsible for the pupil meets, or has deducted from its allocation, the place and top-up cost where the pupil is educated in another authority's provision. It lets funding move with the child across borough boundaries."
+  source: "DfE — High needs funding: operational guide"
+  source_url: https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "The way the cost of a child's place moves between councils when they are educated outside their home area."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms
+- term: Independent and out-of-area alternative provision
+  id: independent-alternative-provision
+  abbr: ''
+  full_term: Independent and out-of-area alternative provision
+  aliases: Independent alternative provision|out-of-area alternative provision|independent AP|out-of-area AP
+  type: substantive
+  definition: "Alternative provision commissioned from independent (non-state) providers, or from provision located outside the responsible local authority's area, rather than from a local maintained pupil referral unit or alternative provision academy. Usually individually commissioned and higher-cost, it is funded through place and top-up arrangements and is often used where local capacity or a pupil's needs require it."
+  source: "DfE — High needs funding: operational guide"
+  source_url: https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide
+  org_ref: ''
+  org_ref_url:
+  scope:
+  - rcvda
+  - clr
+  - bof
+  note: ''
+  agreed: y
+  plain: "Alternative provision bought from private providers or from outside the council's own area, usually at higher cost."
+  groups:
+    rcvda:
+    - Terms
+    - Employment & skills
+    bof:
+    - Education and sector terms

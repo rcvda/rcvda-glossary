@@ -702,9 +702,9 @@
       ],
       "type": "statutory",
       "definition": "The named person who leads a secondary school's careers plan. Every secondary school must have one by law.",
-      "source": "DfE, Careers guidance and access for education and training providers (statutory guidance).",
-      "source_url": null,
-      "org_ref": null,
+      "source": "Education Act 1997, s.42A — provision of careers guidance in schools in England",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1997/44/section/42A",
+      "org_ref": "DfE — Careers guidance and access for education and training providers (statutory guidance)",
       "org_ref_url": null,
       "autolink": true,
       "autolink_exclude": [],
@@ -750,10 +750,10 @@
       ],
       "type": "statutory",
       "definition": "The stage for the youngest children.",
-      "source": "DfE — Statutory framework for the early years foundation stage",
-      "source_url": "https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2",
-      "org_ref": null,
-      "org_ref_url": null,
+      "source": "Childcare Act 2006, s.39 — the Early Years Foundation Stage",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2006/21/section/39",
+      "org_ref": "DfE — Statutory framework for the early years foundation stage",
+      "org_ref_url": "https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2",
       "autolink": true,
       "autolink_exclude": [],
       "context_note": "Building our Futures reaches it through special early-years lessons.",
@@ -774,10 +774,10 @@
       ],
       "type": "statutory",
       "definition": "The primary years, roughly ages 7 to 11.",
-      "source": "National curriculum in England",
-      "source_url": "https://www.gov.uk/government/collections/national-curriculum",
-      "org_ref": null,
-      "org_ref_url": null,
+      "source": "Education Act 2002, Part 6 (ss.76–87) — the National Curriculum and key stages",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2002/32/part/6",
+      "org_ref": "DfE — National curriculum in England",
+      "org_ref_url": "https://www.gov.uk/government/collections/national-curriculum",
       "autolink": true,
       "autolink_exclude": [],
       "context_note": "The main focus of Building our Futures.",
@@ -1293,6 +1293,287 @@
       "short_name": null,
       "order": null,
       "groups": null
+    },
+    {
+      "id": "alternative-provision",
+      "term": "Alternative provision",
+      "abbr": "AP",
+      "full_term": "Alternative provision",
+      "aliases": [
+        "Alternative provision",
+        "AP",
+        "alternative provision"
+      ],
+      "type": "statutory",
+      "definition": "Education for children who cannot be in a mainstream school, for example after exclusion or during illness.",
+      "source": "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1996/56/section/19",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "pupil-referral-unit",
+      "term": "Pupil referral unit",
+      "abbr": "PRU",
+      "full_term": "Pupil referral unit",
+      "aliases": [
+        "Pupil referral unit",
+        "PRU",
+        "pupil referral unit"
+      ],
+      "type": "statutory",
+      "definition": "A local-authority school for children who cannot attend an ordinary school.",
+      "source": "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere (and Sch. 1)",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1996/56/section/19",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "alternative-provision-academy",
+      "term": "Alternative provision academy",
+      "abbr": null,
+      "full_term": "Alternative provision academy",
+      "aliases": [
+        "Alternative provision academy",
+        "AP academy",
+        "alternative provision academy"
+      ],
+      "type": "statutory",
+      "definition": "An alternative-provision school run as an academy rather than by the local council.",
+      "source": "Academies Act 2010, s.1C — alternative provision Academies",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2010/32/section/1C",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "hospital-education",
+      "term": "Hospital education",
+      "abbr": null,
+      "full_term": "Hospital education",
+      "aliases": [
+        "Hospital education",
+        "hospital education",
+        "hospital school"
+      ],
+      "type": "statutory",
+      "definition": "Teaching for children who are too ill to go to school, often while they are in hospital.",
+      "source": "Education Act 1996, s.19 — exceptional provision of education in pupil referral units or elsewhere",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1996/56/section/19",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "section-251",
+      "term": "Section 251",
+      "abbr": null,
+      "full_term": "Section 251 (Apprenticeships, Skills, Children and Learning Act 2009)",
+      "aliases": [
+        "Section 251",
+        "s.251",
+        "s251",
+        "Section 251 outturn",
+        "Section 251 budget",
+        "s251 outturn"
+      ],
+      "type": "statutory",
+      "definition": "The yearly return where each council reports to government what it planned to spend, and what it actually spent, on education.",
+      "source": "Apprenticeships, Skills, Children and Learning Act 2009, s.251 — information about planned and actual expenditure",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2009/22/section/251",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "dedicated-schools-grant",
+      "term": "Dedicated Schools Grant",
+      "abbr": "DSG",
+      "full_term": "Dedicated Schools Grant",
+      "aliases": [
+        "Dedicated Schools Grant",
+        "DSG",
+        "dedicated schools grant"
+      ],
+      "type": "statutory",
+      "definition": "The main government grant that pays for local schools, including special and alternative provision.",
+      "source": "Education Act 2002, s.14 — power to give financial assistance for purposes related to education",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2002/32/section/14",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "high-needs-funding",
+      "term": "High needs funding",
+      "abbr": null,
+      "full_term": "High needs funding",
+      "aliases": [
+        "High needs funding",
+        "high needs funding",
+        "high needs block"
+      ],
+      "type": "substantive",
+      "definition": "The part of school funding meant for children with the greatest additional needs, including those not in a mainstream school.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "place-funding",
+      "term": "Place funding",
+      "abbr": null,
+      "full_term": "Place funding",
+      "aliases": [
+        "Place funding",
+        "place funding",
+        "base place funding",
+        "place-plus"
+      ],
+      "type": "substantive",
+      "definition": "A fixed £10,000 a year that funds a place in a special or alternative school, before any extra for the individual child.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "top-up-funding",
+      "term": "Top-up funding",
+      "abbr": null,
+      "full_term": "Top-up funding",
+      "aliases": [
+        "Top-up funding",
+        "top-up funding",
+        "topup",
+        "top up funding"
+      ],
+      "type": "substantive",
+      "definition": "Extra money a council pays, on top of the fixed place funding, for the particular needs of one child.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "recoupment",
+      "term": "Recoupment",
+      "abbr": null,
+      "full_term": "Recoupment",
+      "aliases": [
+        "Recoupment",
+        "recoupment",
+        "recouped"
+      ],
+      "type": "substantive",
+      "definition": "The way the cost of a child's place moves between councils when they are educated outside their home area.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
+    },
+    {
+      "id": "independent-alternative-provision",
+      "term": "Independent and out-of-area alternative provision",
+      "abbr": null,
+      "full_term": "Independent and out-of-area alternative provision",
+      "aliases": [
+        "Independent alternative provision",
+        "out-of-area alternative provision",
+        "independent AP",
+        "out-of-area AP"
+      ],
+      "type": "substantive",
+      "definition": "Alternative provision bought from private providers or from outside the council's own area, usually at higher cost.",
+      "source": "DfE — High needs funding: operational guide",
+      "source_url": "https://www.gov.uk/government/publications/high-needs-funding-arrangements-2026-to-2027/high-needs-funding-2026-to-2027-operational-guide",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Education and sector terms"
+      ]
     }
   ]
 }
