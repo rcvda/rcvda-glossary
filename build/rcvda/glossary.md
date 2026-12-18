@@ -1,10 +1,10 @@
 # RCVDA organisation-wide glossary — glossary
 
-Lens of the RCVDA estate glossary for **RCVDA organisation-wide glossary** (211 terms, authoritative register). Generated from `glossary.yml`; do not edit by hand.
+Lens of the RCVDA estate glossary for **RCVDA organisation-wide glossary** (212 terms, authoritative register). Generated from `glossary.yml`; do not edit by hand.
 
 > **Source of truth:** [`glossary.yml`](glossary.yml). Do not edit this README by hand — edit `glossary.yml` and run `python3 build.py`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-The glossary is in two parts: an **Abbreviations** list (128 short forms, each with the words it stands for, its source and its organisation reference where one exists) and the **Glossary of terms** (211 entries, each defined once under its spelt-out name with a type and an authoritative source). A term that has an abbreviation is defined in the terms section; the abbreviation points to it. Statutory terms link to the exact section on legislation.gov.uk.
+The glossary is in two parts: an **Abbreviations** list (128 short forms, each with the words it stands for, its source and its organisation reference where one exists) and the **Glossary of terms** (212 entries, each defined once under its spelt-out name with a type and an authoritative source). A term that has an abbreviation is defined in the terms section; the abbreviation points to it. Statutory terms link to the exact section on legislation.gov.uk.
 
 ## Abbreviations
 
@@ -145,6 +145,7 @@ Types: *Statutory terms* — Rooted in an Act of Parliament; the source links to
 
 | Term | Abbr. | Type | Definition | Source (law / authority) | Org reference |
 |---|---|---|---|---|---|
+| **16-19 destination measures** |  | substantive | The Department for Education measure of where young people go in the year after finishing 16-to-18 study (end of Year 13, around age 18) in state-funded mainstream schools and colleges — a sustained destination in education, an apprenticeship or employment; not recorded as a sustained destination; or activity not captured. The post-18 counterpart to the key stage 4 (post-Year-11) destination measures. | [DfE — 16-19 destination measures](https://explore-education-statistics.service.gov.uk/find-statistics/16-19-destination-measures) | — |
 | **Active Lives Survey** |  | substantive | A national survey of physical-activity levels among adults and children in England. | [Sport England — Active Lives](https://www.sportengland.org/research-and-data/data/active-lives) | — |
 | **Active Organisation** |  | method | An organisation currently on its register — not removed, dissolved or struck off. The dashboard's headline figures describe the active sector. | [RCVDA, State of the Sector methodology](https://github.com/rcvda/tees-valley-vcse-sector) | — |
 | **Activity not known (16–17)** | NK | substantive | 16 and 17 year olds whose current activity is not known to the local authority. Authorities vary in how well they track this group, so “not known” proportions can affect the estimated proportion who are NEET; the Department for Education reports the two together as NEET or not known. | [DfE — Participation in education, training and NEET age 16 to 17 by local authority](https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-neet-age-16-to-17-by-local-authority) | — |

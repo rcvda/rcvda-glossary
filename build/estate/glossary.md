@@ -4,7 +4,7 @@ A single, canonical set of definitions, terms and acronyms for the RCVDA estate.
 
 > **Source of truth:** [`glossary.yml`](glossary.yml). Do not edit this README by hand — edit `glossary.yml` and run `python3 build.py`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-The glossary is in two parts: an **Abbreviations** list (263 short forms, each with the words it stands for, its source and its organisation reference where one exists) and the **Glossary of terms** (496 entries, each defined once under its spelt-out name with a type and an authoritative source). A term that has an abbreviation is defined in the terms section; the abbreviation points to it. Statutory terms link to the exact section on legislation.gov.uk.
+The glossary is in two parts: an **Abbreviations** list (263 short forms, each with the words it stands for, its source and its organisation reference where one exists) and the **Glossary of terms** (497 entries, each defined once under its spelt-out name with a type and an authoritative source). A term that has an abbreviation is defined in the terms section; the abbreviation points to it. Statutory terms link to the exact section on legislation.gov.uk.
 
 ## Abbreviations
 
@@ -280,6 +280,7 @@ Types: *Statutory terms* — Rooted in an Act of Parliament; the source links to
 
 | Term | Abbr. | Type | Definition | Source (law / authority) | Org reference |
 |---|---|---|---|---|---|
+| **16-19 destination measures** |  | substantive | The Department for Education measure of where young people go in the year after finishing 16-to-18 study (end of Year 13, around age 18) in state-funded mainstream schools and colleges — a sustained destination in education, an apprenticeship or employment; not recorded as a sustained destination; or activity not captured. The post-18 counterpart to the key stage 4 (post-Year-11) destination measures. | [DfE — 16-19 destination measures](https://explore-education-statistics.service.gov.uk/find-statistics/16-19-destination-measures) | — |
 | **Accessible beach** |  | substantive | A beach with features that make it easier for disabled people to reach and enjoy, such as step-free access, accessible toilets and parking, and equipment like beach wheelchairs. | — | — |
 | **Accessible toilet** |  | substantive | A toilet designed for disabled people, with more space, grab rails and an emergency alarm cord; many are locked with a National Key Scheme (RADAR) key. | [Building Regulations Approved Document M](https://www.gov.uk/government/publications/access-to-and-use-of-buildings-approved-document-m) | — |
 | **Accessing Change Together** | ACT | local-programme | Middlesbrough Council's integrated adult social care service that brings support together for people facing domestic abuse, homelessness and substance use; trained advisers assess need and connect people to the right teams. | [Middlesbrough Council — Accessing Change Together (ACT)](https://www.middlesbrough.gov.uk/adult-social-care/accessing-change-together/) | — |
