@@ -12368,5 +12368,118 @@
     ],
     "context_notes": {},
     "overrides": {}
+  },
+  {
+    "id": "lsoa",
+    "term": "LSOA",
+    "abbr": "LSOA",
+    "full_term": "Lower layer Super Output Area",
+    "aliases": [
+      "LSOA",
+      "LSOAs",
+      "Lower layer Super Output Area",
+      "Lower Super Output Area"
+    ],
+    "type": "substantive",
+    "definition": "A small, stable census geography built by the Office for National Statistics from groups of neighbouring Output Areas, each holding roughly 1,000–3,000 residents (400–1,200 households). These areas are the standard unit for small-area statistics such as deprivation, because their consistent size makes areas comparable.",
+    "source": "Office for National Statistics — Census 2021 geographies (Super Output Areas)",
+    "source_url": "https://www.ons.gov.uk/methodology/geography/ukgeographies/censusgeographies/census2021geographies",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": null,
+    "scope": [
+      "rcvda",
+      "clr",
+      "jsna"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "msoa",
+    "term": "MSOA",
+    "abbr": "MSOA",
+    "full_term": "Middle layer Super Output Area",
+    "aliases": [
+      "MSOA",
+      "MSOAs",
+      "Middle layer Super Output Area",
+      "Middle Super Output Area"
+    ],
+    "type": "substantive",
+    "definition": "A census geography one tier above the Lower layer Super Output Area, built by the Office for National Statistics from groups of those areas, each holding roughly 5,000–15,000 residents (2,000–6,000 households). Used where the Lower layer Super Output Area is too granular — for example in some health and economic statistics.",
+    "source": "Office for National Statistics — Census 2021 geographies (Super Output Areas)",
+    "source_url": "https://www.ons.gov.uk/methodology/geography/ukgeographies/censusgeographies/census2021geographies",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": null,
+    "scope": [
+      "rcvda",
+      "clr",
+      "jsna"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "imd",
+    "term": "IMD",
+    "abbr": "IMD",
+    "full_term": "Index of Multiple Deprivation",
+    "aliases": [
+      "IMD",
+      "Index of Multiple Deprivation",
+      "Indices of Multiple Deprivation",
+      "English Indices of Deprivation"
+    ],
+    "type": "method",
+    "definition": "The English Indices of Deprivation, the official measure of relative deprivation for small areas, produced by the Ministry of Housing, Communities and Local Government. It combines seven weighted domains — income; employment; education, skills and training; health and disability; crime; barriers to housing and services; and living environment — into an overall rank, from which each Lower layer Super Output Area is placed in a decile (1 = the most deprived 10% in England, 10 = the least). The current edition is the English Indices of Deprivation 2025.",
+    "source": "Ministry of Housing, Communities and Local Government — English Indices of Deprivation 2025",
+    "source_url": "https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": null,
+    "scope": [
+      "rcvda",
+      "clr",
+      "jsna"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "gss",
+    "term": "GSS",
+    "abbr": "GSS",
+    "full_term": "Government Statistical Service",
+    "aliases": [
+      "GSS",
+      "GSS code",
+      "GSS codes",
+      "Government Statistical Service",
+      "ONS code"
+    ],
+    "type": "method",
+    "definition": "The standard nine-character codes the Office for National Statistics assigns to every United Kingdom administrative and statistical area (for example E06000003 for Redcar & Cleveland, or E12000001 for the North East region), maintained under the Government Statistical Service. They give each area one stable, unambiguous identifier, so datasets from different sources can be joined reliably even when area names vary.",
+    "source": "Office for National Statistics — Open Geography Portal (standard area codes)",
+    "source_url": "https://geoportal.statistics.gov.uk/",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": null,
+    "scope": [
+      "rcvda",
+      "clr",
+      "jsna"
+    ],
+    "context_notes": {},
+    "overrides": {}
   }
 ]
