@@ -144,7 +144,8 @@
       "full_term": "Crime Survey for England and Wales",
       "aliases": [
         "CSEW",
-        "Crime Survey for England and Wales"
+        "Crime Survey for England and Wales",
+        "Crime Survey for England & Wales"
       ],
       "type": "substantive",
       "definition": "The Office for National Statistics (ONS) victimisation survey; nationally representative but not robust at local-authority level.",

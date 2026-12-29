@@ -54,6 +54,29 @@
       ]
     },
     {
+      "id": "csew",
+      "term": "CSEW",
+      "abbr": "CSEW",
+      "full_term": "Crime Survey for England and Wales",
+      "aliases": [
+        "CSEW",
+        "Crime Survey for England and Wales",
+        "Crime Survey for England & Wales"
+      ],
+      "type": "substantive",
+      "definition": "The Office for National Statistics (ONS) victimisation survey; nationally representative but not robust at local-authority level.",
+      "source": "Crime Survey for England and Wales (Office for National Statistics) — a National Statistic governed by the Statistics and Registration Service Act 2007",
+      "source_url": "https://www.crimesurvey.co.uk/en/index.html",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
+    },
+    {
       "id": "dhsc",
       "term": "DHSC",
       "abbr": "DHSC",
@@ -322,6 +345,28 @@
         "Organisations",
         "Tees Valley"
       ]
+    },
+    {
+      "id": "multiple-disadvantage-md",
+      "term": "Multiple disadvantage (MD)",
+      "abbr": "MD",
+      "full_term": "Multiple disadvantage",
+      "aliases": [
+        "multiple disadvantage",
+        "MD"
+      ],
+      "type": "substantive",
+      "definition": "The programme's cohort: in South Tees, adults in contact with two or more of five intersecting areas of complex need — criminal justice, mental health, homelessness, domestic abuse and substance use (the national Changing Futures cohort, per the MHCLG 2020 Prospectus, is three or more). The series adopts this working cohort definition as its primary frame. Hard Edges 'severe and multiple disadvantage (SMD)' is the foundational prevalence comparator.",
+      "source": "South Tees Delivery Plan (Version 2) / MHCLG (2020) Changing Futures Prospectus (working cohort definition); comparator: Bramley et al. (2015) Hard Edges, Lankelly Chase Foundation.",
+      "source_url": null,
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
     },
     {
       "id": "nhs",
@@ -5518,6 +5563,32 @@
       "short_name": null,
       "order": null,
       "groups": null
+    },
+    {
+      "id": "gdp-deflator",
+      "term": "GDP deflator",
+      "abbr": null,
+      "full_term": "GDP deflator",
+      "aliases": [
+        "GDP deflator",
+        "gross domestic product deflator",
+        "deflator"
+      ],
+      "type": "method",
+      "definition": "The whole-economy price index that HM Treasury and the Office for National Statistics use to convert monetary values between years, stripping out general inflation so amounts from different years compare in the prices of a single base year. Used here to express costs in 2026-27 prices.",
+      "source": "HM Treasury GDP deflators at market prices",
+      "source_url": "https://www.gov.uk/government/collections/gdp-deflators-at-market-prices-and-money-gdp",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Statistics & data sources"
+      ]
     }
   ]
 }

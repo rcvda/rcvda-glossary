@@ -601,7 +601,8 @@
     "full_term": "Crime Survey for England and Wales",
     "aliases": [
       "CSEW",
-      "Crime Survey for England and Wales"
+      "Crime Survey for England and Wales",
+      "Crime Survey for England & Wales"
     ],
     "type": "substantive",
     "definition": "The Office for National Statistics (ONS) victimisation survey; nationally representative but not robust at local-authority level.",
@@ -613,7 +614,8 @@
     "autolink_exclude": [],
     "plain": null,
     "scope": [
-      "clr.da"
+      "clr.da",
+      "rcvda"
     ],
     "context_notes": {},
     "overrides": {}
@@ -2263,7 +2265,8 @@
       "clr.hf",
       "clr.kw",
       "clr.md",
-      "clr.tip"
+      "clr.tip",
+      "rcvda"
     ],
     "context_notes": {
       "clr": "The sector (MEAM) frames multiple disadvantage as a systemic rather than individual issue — rooted in long-term poverty, trauma, abuse and neglect and compounded by discrimination — and as gendered, with women over-represented at the sharpest end (Gender Matters, 2020)."
@@ -12478,6 +12481,31 @@
       "rcvda",
       "clr",
       "jsna"
+    ],
+    "context_notes": {},
+    "overrides": {}
+  },
+  {
+    "id": "gdp-deflator",
+    "term": "GDP deflator",
+    "abbr": null,
+    "full_term": "GDP deflator",
+    "aliases": [
+      "GDP deflator",
+      "gross domestic product deflator",
+      "deflator"
+    ],
+    "type": "method",
+    "definition": "The whole-economy price index that HM Treasury and the Office for National Statistics use to convert monetary values between years, stripping out general inflation so amounts from different years compare in the prices of a single base year. Used here to express costs in 2026-27 prices.",
+    "source": "HM Treasury GDP deflators at market prices",
+    "source_url": "https://www.gov.uk/government/collections/gdp-deflators-at-market-prices-and-money-gdp",
+    "org_ref": null,
+    "org_ref_url": null,
+    "autolink": true,
+    "autolink_exclude": [],
+    "plain": null,
+    "scope": [
+      "rcvda"
     ],
     "context_notes": {},
     "overrides": {}
