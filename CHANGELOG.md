@@ -1,5 +1,13 @@
 # Changelog — rcvda-glossary
 
+## 2026-12-14 — Cost / alternative-provision vocabulary added; four education terms re-rooted (rcvda, clr, bof)
+- Added 11 cost / alternative-provision terms for the suspensions & exclusions dashboard cost section, scope `rcvda, clr, bof`, `agreed: y` (not the Changing Futures strand lenses, so the four approved deep-dive reports are untouched): Alternative provision, Pupil referral unit, Alternative provision academy, Hospital education, Independent and out-of-area alternative provision, Section 251, Dedicated Schools Grant, High needs funding, Place funding, Top-up funding, Recoupment.
+- Statutory terms rooted to legislation.gov.uk: AP / PRU / hospital education → Education Act 1996 s.19; AP academy → Academies Act 2010 s.1C; Section 251 → ASCLA 2009 s.251; DSG → Education Act 2002 s.14. The funding terms (high needs, place, top-up, recoupment, independent / out-of-area AP) sourced to the DfE High needs funding operational guide.
+- Re-rooted four existing education terms to their Acts — `source` / `source_url` only, definitions unchanged, prior gov.uk links moved to `org_ref`: Early Years Foundation Stage → Childcare Act 2006 s.39; Key Stage 2 & Key Stage 4 → Education Act 2002 Part 6; Careers Leader → Education Act 1997 s.42A; Fuel poverty → Warm Homes and Energy Conservation Act 2000 s.1. These four are scoped `bof` / `rcvda` / `fpt` only — none on the Changing Futures strand lenses.
+- Rebuilt via `build.py`: no validation errors; verified zero new ids leaked into the five `clr.<strand>` feeds.
+- Deploy: committed + pushed; jsDelivr feeds purged (rcvda, clr, bof, fpt, estate).
+
+
 ## 2026-12-12 — Suspensions & exclusions terms added (rcvda, clr, bof)
 - Added 8 education terms for the suspensions & exclusions dashboard, scope `rcvda, clr, bof`, `agreed: y`: Suspension, Permanent exclusion, Suspension rate, One or more suspension rate, Persistent disruptive behaviour, Special educational needs, Education, Health and Care plan, SEN support. Statutory terms sourced to legislation.gov.uk / DfE statutory guidance; the two rate measures to the DfE pupil exclusion statistics methodology.
 - `special-educational-needs` (SEN, Children and Families Act 2014 s.20) kept distinct from the existing `send` (SEND, Part 3); the `SEND` alias stays on `send` and is not duplicated here.
