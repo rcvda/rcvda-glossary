@@ -4160,6 +4160,27 @@
       "short_name": null,
       "order": null,
       "groups": null
+    },
+    {
+      "id": "council-of-europe",
+      "term": "Council of Europe",
+      "abbr": null,
+      "full_term": "Council of Europe",
+      "aliases": [
+        "Council of Europe"
+      ],
+      "type": "organisation",
+      "definition": "An organisation of 46 European countries, set up in 1949 to protect human rights, democracy and the rule of law. The UK was a founder member. It is separate from the European Union. It is responsible for the Istanbul Convention on violence against women and domestic violence.",
+      "source": "Council of Europe — key facts",
+      "source_url": "https://www.coe.int/en/web/portal/the-council-of-europe-key-facts",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": null
     }
   ]
 }
