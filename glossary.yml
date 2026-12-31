@@ -4482,6 +4482,7 @@
     - Mental health & capacity law
 - term: Mental capacity
   id: mental-capacity
+  autolink_exclude: capacity
   abbr: ''
   full_term: Mental capacity
   aliases: Mental capacity|capacity|lacks capacity
@@ -7198,7 +7199,12 @@
   org_ref: ''
   org_ref_url:
   scope:
+  - rcvda
   - tvat
+  groups:
+    rcvda:
+    - Terms
+    - Miscellaneous
   note: ''
   agreed: y
   plain: Getting about by walking, wheeling or cycling instead of going by car.
@@ -9252,6 +9258,7 @@
     rcvda: *id002
 - term: Active Organisation
   id: active-organisation
+  autolink_exclude: active
   abbr: ''
   full_term: Active Organisation
   aliases: Active Organisation|active organisation|active

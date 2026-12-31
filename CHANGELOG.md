@@ -1,5 +1,11 @@
 # Changelog — rcvda-glossary
 
+## 2026-12-31 — Bare "active" and "capacity" no longer auto-link; Active travel added to the rcvda lens
+- **Active Organisation** (`active-organisation`): `autolink_exclude: active`. The bare word was linking wherever "active" appeared (e.g. "Active Travel" and "active development" on the Community-led Research site). The full phrase still links, and the alias stays for author-marked terms. Known effect: the State of the Sector dashboard honours the same setting, so bare "active" loses its tip there; the entry stays in its glossary panel.
+- **Active travel** (`active-travel`): scope extended from `tvat` to `rcvda, tvat`, so the sites on the rcvda feed show the correct definition.
+- **Mental capacity** (`mental-capacity`): `autolink_exclude: capacity`. On RCVDA pages the bare word almost always means something else ("community capacity building", "workforce capacity"). "Mental capacity" and "lacks capacity" still link.
+- No definition changed. None of these terms is on the Changing Futures strand lenses, so the four approved deep-dive reports are untouched. Approved by Peter Neal, 31 December 2026.
+
 ## 2026-12-29 — Council of Europe added (rcvda, clr)
 - **Council of Europe** (`council-of-europe`, `type: organisation`, scope `rcvda, clr`, `agreed: y`): added for the refuge benchmark on the domestic abuse dashboard. Sourced to the Council of Europe's key facts page. Wording approved by Peter Neal, 29 December 2026.
 - Not on the Changing Futures strand lenses, so the four approved deep-dive reports are untouched. No existing term changed.

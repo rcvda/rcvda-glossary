@@ -2335,7 +2335,9 @@
       "org_ref": null,
       "org_ref_url": null,
       "autolink": true,
-      "autolink_exclude": [],
+      "autolink_exclude": [
+        "capacity"
+      ],
       "context_note": null,
       "short_name": null,
       "order": null,
@@ -4194,6 +4196,31 @@
       ]
     },
     {
+      "id": "active-travel",
+      "term": "Active travel",
+      "abbr": null,
+      "full_term": "Active travel",
+      "aliases": [
+        "Active travel",
+        "active transport"
+      ],
+      "type": "substantive",
+      "definition": "Making everyday journeys, or parts of journeys, by physically active means — chiefly walking, wheeling and cycling — rather than by motor vehicle.",
+      "source": "Department for Transport — The second Cycling and Walking Investment Strategy (CWIS2), 2022",
+      "source_url": "https://www.gov.uk/government/publications/the-second-cycling-and-walking-investment-strategy",
+      "org_ref": null,
+      "org_ref_url": null,
+      "autolink": true,
+      "autolink_exclude": [],
+      "context_note": null,
+      "short_name": null,
+      "order": null,
+      "groups": [
+        "Terms",
+        "Miscellaneous"
+      ]
+    },
+    {
       "id": "free-school-meals",
       "term": "Free school meals",
       "abbr": "FSM",
@@ -4679,7 +4706,9 @@
       "org_ref": null,
       "org_ref_url": null,
       "autolink": true,
-      "autolink_exclude": [],
+      "autolink_exclude": [
+        "active"
+      ],
       "context_note": null,
       "short_name": null,
       "order": null,

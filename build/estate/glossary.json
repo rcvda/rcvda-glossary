@@ -5763,7 +5763,9 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
-    "autolink_exclude": [],
+    "autolink_exclude": [
+      "capacity"
+    ],
     "plain": null,
     "scope": [
       "rcvda"
@@ -8665,6 +8667,7 @@
     "autolink_exclude": [],
     "plain": "Getting about by walking, wheeling or cycling instead of going by car.",
     "scope": [
+      "rcvda",
       "tvat"
     ],
     "context_notes": {},
@@ -11577,7 +11580,9 @@
     "org_ref": null,
     "org_ref_url": null,
     "autolink": true,
-    "autolink_exclude": [],
+    "autolink_exclude": [
+      "active"
+    ],
     "plain": null,
     "scope": [
       "rcvda"
